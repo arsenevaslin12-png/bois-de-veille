@@ -1,0 +1,694 @@
+=== trajet ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- trajet
+route de 409 points : arrivé au point 401, blocages 0
+sentier de 158 points : arrivé au point 150, blocages 0
+sentier de 163 points : arrivé au point 155, blocages 0
+sentier de 151 points : arrivé au point 143, blocages 0
+sentier de 71 points : arrivé au point 63, blocages 0
+sentier de 91 points : arrivé au point 83, blocages 0
+sentier de 128 points : arrivé au point 120, blocages 0
+
+=== partie ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- partie
+col en 2.3 s : Prendre le fusible  y 1.15
+Photo ignorée sans rendu : scierie
+  porte « fusible », reste 2, câble -1.0
+gare en 0.0 s : Monter le fusible  y 0.29
+  porte «  », reste 1, câble -1.0
+scierie en 2.3 s : Prendre la courroie  y 1.14
+  porte « courroie », reste 1, câble -1.0
+gare en 0.0 s : Monter la courroie  y 0.29
+  porte «  », reste 0, câble -1.0
+gare en 0.0 s : Démarrer le téléphérique  y 0.29
+  porte «  », reste 0, câble 48.5
+Photo ignorée sans rendu : cable
+fini true en jeu false
+Photo ignorée sans rendu : fin
+
+=== gibier ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- gibier
+Tir 1 · 9 flèches restantes · cerf à 16.8 m · vie 18.2
+Tir 2 · 8 flèches restantes · cerf à 14.5 m · vie -23.6
+cerf mort true en 2 flèches, vie -23.6
+Photo ignorée sans rendu : chasse
+action : Dépecer
+Photo ignorée sans rendu : depece
+viande 5
+OK  feu de camp allumé
+action : Cuire la viande
+Photo ignorée sans rendu : cuisine
+cuite, faim 30 → 75
+OK  dépeçage, cuisson et repas
+WENDIGO { &"nuit": 1, &"tactique": "rabat", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+Wendigo, vie 260.0 → 183.5, état fuit
+OK  dégâts du fusil
+
+=== chasse ===
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3050
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+--- chasse
+photo bete-cerf
+APPARITION cerf images=32 max_ms=32.595 photo_incluse
+photo mort-cerf
+action : aucune à 5.7 m
+photo bete-sanglier
+APPARITION sanglier images=30 max_ms=30.594 photo_incluse
+photo bete-loup
+APPARITION loup images=32 max_ms=30.839 photo_incluse
+photo mort-loup
+action : aucune à 3.5 m
+photo bete-renard
+APPARITION renard images=31 max_ms=30.696 photo_incluse
+photo bete-lievre
+APPARITION lievre images=32 max_ms=37.102 photo_incluse
+
+=== nuit ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- nuit
+     0 s  17.81 h  Wendigo absent   à  97 m   vie 100 chaleur 99
+WENDIGO { &"nuit": 1, &"tactique": "rabat", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+     9 s  18.71 h  Wendigo rabat    à 216 m   vie 100 chaleur 93
+    22 s  19.95 h  Wendigo rode     à 248 m   vie 100 chaleur 85
+    30 s  20.73 h  Wendigo fuit     à 172 m   vie 100 chaleur 79
+    32 s  20.99 h  Wendigo absent   à 209 m   vie 100 chaleur 77
+    45 s  22.21 h  Wendigo rabat    à 269 m   vie 100 chaleur 68
+    56 s  23.26 h  Wendigo rode     à 248 m   vie 100 chaleur 58
+    64 s  00.05 h  Wendigo fuit     à 172 m   vie 100 chaleur 51
+    66 s  00.25 h  Wendigo absent   à 193 m   vie 100 chaleur 49
+    75 s  01.19 h  Wendigo rabat    à 196 m   vie 100 chaleur 39
+    91 s  02.73 h  Wendigo rode     à 220 m   vie 100 chaleur 24
+    99 s  03.52 h  Wendigo fuit     à 171 m   vie 100 chaleur 16
+   101 s  03.71 h  Wendigo absent   à 199 m   vie 100 chaleur 14
+   113 s  04.86 h  Wendigo rabat    à 185 m   vie 100 chaleur 3
+   123 s  05.84 h  Wendigo rode     à 221 m   vie 60 chaleur 0
+   123 s  05.85 h  Wendigo seuil    à 221 m   vie 59 chaleur 0
+fin de la nuit : fini true mort true vie 0 heure 6.8
+
+=== vie ===
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3050
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+--- vie
+OK  10 points tirés avant observation
+VIE 10.5h 01 x=137.99 z=104.57 cap=133.4 duree=30.00 vus=8 gibier=2 sons=2 sans_evenement_max=9.25
+VIE 10.5h 02 x=42.87 z=165.23 cap=155.7 duree=30.04 vus=3 gibier=0 sons=2 sans_evenement_max=11.83
+VIE 10.5h 03 x=-170.79 z=80.92 cap=-1.1 duree=30.00 vus=2 gibier=0 sons=2 sans_evenement_max=8.13
+VIE 10.5h 04 x=-103.18 z=102.53 cap=76.2 duree=30.00 vus=7 gibier=1 sons=3 sans_evenement_max=8.42
+VIE 10.5h 05 x=-145.68 z=130.47 cap=41.2 duree=30.04 vus=7 gibier=0 sons=2 sans_evenement_max=11.62
+VIE 10.5h 06 x=-95.53 z=57.23 cap=64.6 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=10.75
+VIE 10.5h 07 x=70.81 z=7.55 cap=-124.0 duree=30.04 vus=14 gibier=0 sons=2 sans_evenement_max=8.37
+VIE 10.5h 08 x=-84.16 z=144.07 cap=171.9 duree=30.04 vus=8 gibier=0 sons=1 sans_evenement_max=10.62
+VIE 10.5h 09 x=-47.62 z=143.67 cap=-110.1 duree=30.00 vus=7 gibier=0 sons=2 sans_evenement_max=11.21
+VIE 10.5h 10 x=-61.48 z=87.79 cap=159.6 duree=30.00 vus=2 gibier=0 sons=3 sans_evenement_max=9.25
+VIE 22.0h 01 x=137.99 z=104.57 cap=133.4 duree=30.00 vus=3 gibier=2 sons=2 sans_evenement_max=10.58
+VIE 22.0h 02 x=42.87 z=165.23 cap=155.7 duree=30.00 vus=0 gibier=0 sons=2 sans_evenement_max=15.71
+VIE 22.0h 03 x=-170.79 z=80.92 cap=-1.1 duree=30.00 vus=2 gibier=0 sons=3 sans_evenement_max=11.08
+VIE 22.0h 04 x=-103.18 z=102.53 cap=76.2 duree=30.00 vus=1 gibier=0 sons=1 sans_evenement_max=15.13
+VIE 22.0h 05 x=-145.68 z=130.47 cap=41.2 duree=30.00 vus=1 gibier=0 sons=3 sans_evenement_max=17.42
+VIE 22.0h 06 x=-95.53 z=57.23 cap=64.6 duree=30.00 vus=3 gibier=0 sons=2 sans_evenement_max=10.25
+VIE 22.0h 07 x=70.81 z=7.55 cap=-124.0 duree=30.00 vus=2 gibier=0 sons=2 sans_evenement_max=13.71
+VIE 22.0h 08 x=-84.16 z=144.07 cap=171.9 duree=30.04 vus=1 gibier=0 sons=2 sans_evenement_max=10.46
+VIE 22.0h 09 x=-47.62 z=143.67 cap=-110.1 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=11.62
+VIE 22.0h 10 x=-61.48 z=87.79 cap=159.6 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=9.25
+VIE BILAN 20/20, mouvements=77 gibier=5 sons=42 pire intervalle=17.42s / mur=141.764
+VIE espèces, transitions comprises : { "pic": { &"vus": 10, &"entendus": 2 }, "mesange": { &"vus": 21, &"entendus": 12 }, "corneille": { &"vus": 24, &"entendus": 7 }, "rapace": { &"vus": 1, &"entendus": 0 }, "ecureuil": { &"vus": 6, &"entendus": 0 }, "chouette": { &"vus": 23, &"entendus": 21 } }
+OK  20 fenêtres de 30 secondes animées sans prédateur surnaturel
+OK  Wendigo à proximité, interruption des voix et aucun nouvel appel pendant 21 s
+OK  retour des oiseaux après la fuite du Wendigo
+
+=== batiments ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- batiments
+BAT OK tour entrée (y=122.85)
+BAT OK tour ouverture par E
+BAT OK quatre volées, arrivée au plancher
+BAT OK mobilier de garde
+BAT OK tour sortie
+BAT OK tour fermeture par E
+BAT OK poste entrée (y=130.53)
+BAT OK poste ouverture par E
+BAT OK poste équipé
+BAT OK poste sortie
+BAT OK poste fermeture par E
+BAT OK station entrée (y=121.61)
+BAT OK station ouverture par E
+BAT OK station sortie
+BAT OK station fermeture par E
+BAT OK chapelle entrée (y=101.55)
+BAT OK chapelle ouverture par E
+BAT OK chapelle sortie
+BAT OK chapelle fermeture par E
+BAT OK galerie entrée (y=76.21)
+BAT OK galerie sortie
+BAT OK cabane entrée (y=113.33)
+BAT OK cabane ouverture par E
+BAT OK cabane sortie
+BAT OK cabane fermeture par E
+BAT OK latrines entrée (y=121.03)
+BAT OK latrines ouverture par E
+BAT OK latrines sortie
+BAT OK latrines fermeture par E
+BAT OK hangar entrée (y=112.19)
+BAT OK hangar sortie
+BAT OK relais entrée (y=110.37)
+BAT OK relais ouverture par E
+BAT OK relais sortie
+BAT OK relais fermeture par E
+BAT OK action jumelles
+BAT OK action poele
+BAT OK action radio
+BAT OK action cles
+BAT OK action tiroir
+BAT OK action generateur
+BAT OK action ration
+BAT OK action relais
+BAT OK reprise de l'objectif téléphérique
+BAT OK Wendigo galerie entrée
+BAT OK Wendigo galerie sortie
+BAT OK Wendigo hangar entrée
+BAT OK Wendigo hangar sortie
+BAT OK porte retrouvée ouverte hors du regard
+BAT OK extinction de la lueur regardée
+BAT OK empreintes humaines à l'aube
+BILAN BATIMENTS 0 erreurs
+
+=== secte ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- secte
+SECTE OK six adultes, deux feux et trois billets
+SECTE OK activités sans feu rituel en journée
+SECTE OK itinéraire de 136.7 m
+SECTE OK 949 points du sentier vérifiés, obstacles=0 []
+SECTE OK veillée à la tombée du jour
+SECTE OK chant ponctuel mono de 13.14 s
+SECTE OK départ en file
+SECTE OK immobilité sous le faisceau
+SECTE OK reprise après extinction
+RONDE 2 (-81.29804, 103.1488, -4.563481) -> (-82.99323, 104.146, -3.006767) marche 27.38
+RONDE 2 (-121.9632, 116.45, 19.34142) -> (-122.0, 116.6556, 21.20256) marche 86.72
+Trajet marqueur 136.681365966797/136.681365966797 (-116.5421, 119.9105, 67.1176) cible (-116.5421, 119.9642, 67.1176) action marque but (-116.5421, 119.9092, 67.1176)
+SECTE OK arrivée du marqueur au bas du perron
+SECTE OK aucun déplacement sous les yeux du joueur
+Porteur (-121.4036, 120.0023, 62.5264) état retour charge false dépôt true
+SECTE OK marque et offrande déplacée hors de vue
+SECTE OK effacement refusé à distance
+SECTE OK le Wendigo vise le refuge marqué
+SECTE OK action d’effacement accessible au seuil
+SECTE OK l’effacement détourne le Wendigo
+SECTE OK le billet de la clairière est atteignable
+SECTE OK lecture par le joueur concerné
+SECTE OK retour à la clairière sans recréer la marque
+SECTE OK matin silencieux, aucun dégât
+SECTE OK objets réinitialisés à la partie suivante
+SECTE BILAN 21/21 contrôles, erreurs=0
+
+=== ronde ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- ronde
+RONDE OK tour carte
+RONDE OK tour jumelles
+RONDE OK tour radio
+RONDE OK tour poele
+RONDE OK poste cles
+RONDE OK poste tiroir
+RONDE OK poste generateur
+RONDE OK poste cachette
+RONDE OK station ration
+RONDE OK relais relais
+RONDE OK chapelle registre
+RONDE OK galerie fleches
+RONDE OK cabane munitions
+RONDE OK hangar buches
+OK  quatorze actions de garde et de ravitaillement par E
+
+=== instinct ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- instinct
+Pente maximale au départ 24.6 deg
+OK  emplacements de repos praticables pour les 27 animaux
+OK  la harde relève la tête
+OK  fuite de groupe à partir d'une biche
+OK  le loup suit le sang malgré une piste plus proche
+OK  meute sur la même voie
+OK  le lièvre détale devant le renard
+OK  mulotage
+OK  fouissage animé
+OK  la neige est retournée
+OK  prédateur et gibier fuient le Wendigo
+
+=== liaisons,acces,parois ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- liaisons
+Extrémité 0/0 : 13 sur 13 position (-184.8711, 137.3674, 156.362)
+Extrémité 0/1 : 409 sur 409 position (124.8155, 70.53513, -32.54707)
+Extrémité 1/0 : 13 sur 13 position (-4.998488, 129.3775, 157.0078)
+Extrémité 1/1 : 158 sur 158 position (-115.4049, 119.9073, 68.0574)
+Extrémité 2/0 : 13 sur 13 position (-112.8233, 119.5734, 59.11371)
+Extrémité 2/1 : 163 sur 163 position (7.709687, 56.73177, -47.62937)
+Extrémité 3/0 : 13 sur 13 position (48.05567, 108.0463, 64.01268)
+Extrémité 3/1 : 151 sur 151 position (10.26063, 56.72228, -41.51232)
+Extrémité 4/0 : 13 sur 13 position (-121.9986, 119.7067, 56.38174)
+Extrémité 4/1 : 71 sur 71 position (-128.3408, 110.607, -15.26342)
+Extrémité 5/0 : 13 sur 13 position (-112.6478, 119.5699, 59.2154)
+Extrémité 5/1 : 91 sur 91 position (-49.29165, 91.42919, 69.7422)
+Extrémité 6/0 : 13 sur 13 position (-39.04602, 90.31162, 55.04875)
+Extrémité 6/1 : 128 sur 128 position (10.26181, 56.72132, -41.51461)
+OK  14 sur 14 extrémités parcourues
+--- acces
+Entrée meules OK à (-119.3322, 121.0589, 71.42508)
+Sortie meules OK
+Entrée col OK à (12.38851, 57.88069, -43.03534)
+Sortie col OK
+Entrée scierie OK à (58.1955, 110.6476, 80.60352)
+Sortie scierie OK
+Entrée abandon OK à (127.7095, 71.68212, -32.64034)
+Sortie abandon OK
+Accès : 0 erreurs
+--- parois
+Approches cerf et Wendigo : 320, pas déviés ou arrêtés 5474, pénétrations 0
+
+=== approche ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- approche
+WENDIGO { &"nuit": 1, &"tactique": "leurre", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+Angle 15 distance finale 2.3
+Angle 30 distance finale 2.3
+Angle 45 distance finale 2.2
+Angle 60 distance finale 2.2
+Angle 75 distance finale 2.2
+Angle 90 distance finale 2.2
+Angle 105 distance finale 2.3
+Angle 135 distance finale 2.3
+Angle 165 distance finale 2.3
+Angle 225 distance finale 2.3
+Poursuites 10/10 ; passages interdits 0
+OK  déplacements du Wendigo
+
+=== chutes ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- chutes
+Photo ignorée sans rendu : flanc-cerf
+Photo ignorée sans rendu : flanc-cerf-bois
+Photo ignorée sans rendu : flanc-sanglier
+Photo ignorée sans rendu : flanc-loup
+Photo ignorée sans rendu : flanc-renard
+Photo ignorée sans rendu : flanc-lievre
+Photo ignorée sans rendu : flanc-biche
+Pente du talus = 51.0 deg
+Photo ignorée sans rendu : flanc-pente
+
+=== survie ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- survie
+OK  sapin accessible
+Arbre 625 à (-45.0, 85.82633, -104.5)
+Photo ignorée sans rendu : hache
+OK  chute et création d’une pile
+Photo ignorée sans rendu : rondins
+OK  interaction bois
+OK  transport des trois rondins
+OK  dépôt
+OK  interaction bois
+OK  emplacement d’abri valide
+Photo ignorée sans rendu : plan
+OK  interaction batir
+OK  abri construit, un rondin restant
+Abri (23.0, 55.7359, -57.85)
+Photo ignorée sans rendu : abri
+Photo ignorée sans rendu : sous-abri
+Sous l’abri (-0.026726, 0.025974, 0.135067) chaleur 49.927777777778 → 49.927777777778
+OK  entrée à pied et protection du froid
+OK  sortie à pied
+OK  interaction bois
+OK  emplacement de feu valide
+OK  interaction batir
+OK  foyer allumé et chaleur reçue
+Photo ignorée sans rendu : foyer
+OK  nouvelle partie, forêt et foyers restaurés
+
+=== ia_betes ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- ia_betes
+JOURNEE cerf choix=["nourriture", "surveillance", "repos", "eau", "groupe", "abri"] amplitude=(0.712264, 0.639367, 0.914437) metres=1139.5 abri=218
+OK  cerf · cycle complet, départ vers l'eau, repos et abri
+OK  cerf · vent, angle de vue, éclairage, mouvement
+OK  cerf · évitement local pendant plusieurs heures puis oubli
+JOURNEE lievre choix=["nourriture", "repos", "eau", "exploration", "abri", "territoire"] amplitude=(1.0, 0.818519, 1.0) metres=682.8 abri=219
+OK  lievre · cycle complet, départ vers l'eau, repos et abri
+OK  lievre · vent, angle de vue, éclairage, mouvement
+OK  lievre · évitement local pendant plusieurs heures puis oubli
+JOURNEE renard choix=["nourriture", "repos", "eau", "abri"] amplitude=(0.486942, 0.639552, 0.868121) metres=1202.6 abri=220
+OK  renard · cycle complet, départ vers l'eau, repos et abri
+OK  renard · vent, angle de vue, éclairage, mouvement
+OK  renard · évitement local pendant plusieurs heures puis oubli
+JOURNEE sanglier choix=["nourriture", "repos", "eau", "exploration", "abri", "territoire"] amplitude=(1.0, 0.834027, 1.0) metres=830.0 abri=220
+OK  sanglier · cycle complet, départ vers l'eau, repos et abri
+OK  sanglier · vent, angle de vue, éclairage, mouvement
+OK  sanglier · évitement local pendant plusieurs heures puis oubli
+JOURNEE loup choix=["nourriture", "eau", "repos", "territoire", "abri", "eviter"] amplitude=(0.429468, 0.639488, 0.986482) metres=1111.1 abri=218
+OK  loup · cycle complet, départ vers l'eau, repos et abri
+OK  loup · vent, angle de vue, éclairage, mouvement
+OK  loup · évitement local pendant plusieurs heures puis oubli
+COUT PENSER 26400 appels, moyenne 157.04 microsecondes par animal actif, hors déplacement et rendu
+OK  ordre d'accès au repas à 0 s
+OK  ordre d'accès au repas à 10 s
+OK  ordre d'accès au repas à 25 s
+OK  ordre d'accès au repas à 50 s
+OK  corneilles, renard, loups, puis Wendigo
+OK  le renard mange à portée de la viande
+OK  le renard repart avec un morceau
+OK  le loup est à portée de la viande
+OK  consommation effective et disparition de l'appât
+OK  un loup affamé chasse le cerf aperçu
+OK  morsure, sang et fuite du cerf blessé
+OK  le blessé cherche un lieu à l'écart de la harde
+OK  le cerf blessé se couche à destination
+OK  le loup détecte un joueur et le contourne
+OK  un regard soutenu fait reculer le loup
+OK  sanglier surpris de très près
+OK  charge brève puis fuite
+
+=== ia_secte ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- ia_secte
+OK  guetteur voit devant lui
+OK  guetteur entend derrière lui sans voir
+OK  guetteur reçoit l’alerte
+OK  guetteur reprend une tâche
+OK  porteur voit devant lui
+OK  porteur entend derrière lui sans voir
+OK  porteur reçoit l’alerte
+OK  porteur reprend une tâche
+OK  marqueur voit devant lui
+OK  marqueur entend derrière lui sans voir
+OK  marqueur reçoit l’alerte
+OK  marqueur reprend une tâche
+OK  pisteur voit devant lui
+OK  pisteur entend derrière lui sans voir
+OK  pisteur reçoit l’alerte
+OK  pisteur reprend une tâche
+OK  meneuse voit devant lui
+OK  meneuse entend derrière lui sans voir
+OK  meneuse reçoit l’alerte
+OK  meneuse reprend une tâche
+OK  doute voit devant lui
+OK  doute entend derrière lui sans voir
+OK  doute reçoit l’alerte
+OK  doute reprend une tâche
+OK  guetteur en retrait
+OK  charge lâchée
+OK  ballot du porteur conservé au sol
+OK  meneuse au camp
+OK  avertissement unique avec tirage favorable
+OK  aide non répétée
+OK  le pisteur éteint sa lampe
+OK  un bruit suffit à interrompre la marque
+OK  la meneuse fuit la bête
+OK  aucun vol en rencontre pacifique
+OK  le pisteur prend une seule ration sous la contrainte
+OK  pas de harcèlement après un vol
+OK  le feu de fortune est étouffé après une menace
+OK  porte retenue brièvement pour couvrir la fuite
+OK  le verrou est libéré automatiquement
+IA_SECTE fin des contrôles
+
+=== ia_wendigo ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- ia_wendigo
+IA_WENDIGO OK couloir de test ouvert sur le relief
+IA_WENDIGO OK joueur silencieux derrière, hors cône et sous le vent
+IA_WENDIGO OK vent inversé, estimation olfactive imprécise
+IA_WENDIGO OK vue directe et reconnaissance du joueur isolé
+IA_WENDIGO OK la cible cachée bouge, le dernier point perçu reste immobile
+IA_WENDIGO OK piste perdue et cible oubliée
+IA_WENDIGO OK une empreinte mène au pied imprimé et pas au joueur
+IA_WENDIGO OK une trace déjà lue ne remonte pas le temps
+IA_WENDIGO OK le fusil s'entend sans révéler le tireur
+IA_WENDIGO OK deux approches repoussées par les flammes
+IA_WENDIGO OK attente au-delà du délai tant que le foyer brûle
+IA_WENDIGO OK réévaluation après extinction du feu
+IA_WENDIGO OK signal de charge donné à l'avance
+IA_WENDIGO OK frappe armée après avertissement
+IA_WENDIGO OK esquive latérale ou passage derrière la bête pendant l'armé
+WENDIGO impact après file, indice vue, annonce 1,24 s minimum, armé 0,64 s
+IA_WENDIGO OK une seule atteinte au contact face à la frappe
+IA_WENDIGO OK ni apparition ni disparition près du joueur
+IA_WENDIGO OK deux cachettes distantes et le même indice donnent la même poursuite
+IA_WENDIGO OK le mur du chalet coupe la vue
+IA_WENDIGO OK un refuge reconnu est mémorisé et protège son occupant
+IA_WENDIGO OK montée sur un vrai tronc et trois griffures
+IA_WENDIGO OK retour au sol avant la fuite
+WENDIGO { &"nuit": 1, &"tactique": "arbre", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+WENDIGO { &"nuit": 2, &"tactique": "affut", &"lieux": 10, &"refuges": 0, &"solitaires": 1, &"tirs": 0, &"feux": 1, &"secteur": (-110, 76) }
+WENDIGO { &"nuit": 3, &"tactique": "file", &"lieux": 14, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-110, 74) }
+WENDIGO { &"nuit": 4, &"tactique": "harde", &"lieux": 14, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-110, 74) }
+WENDIGO { &"nuit": 5, &"tactique": "file", &"lieux": 14, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-110, 74) }
+WENDIGO { &"nuit": 6, &"tactique": "leurre", &"lieux": 23, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-117, 52) }
+WENDIGO { &"nuit": 7, &"tactique": "rabat", &"lieux": 28, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 52) }
+WENDIGO { &"nuit": 8, &"tactique": "affut", &"lieux": 25, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 52) }
+WENDIGO { &"nuit": 9, &"tactique": "absence", &"lieux": 23, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 52) }
+WENDIGO { &"nuit": 10, &"tactique": "harde", &"lieux": 23, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 52) }
+WENDIGO { &"nuit": 11, &"tactique": "file", &"lieux": 23, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-125, 68) }
+WENDIGO { &"nuit": 12, &"tactique": "absence", &"lieux": 22, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-125, 68) }
+WENDIGO { &"nuit": 13, &"tactique": "arbre", &"lieux": 22, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 52) }
+WENDIGO { &"nuit": 14, &"tactique": "file", &"lieux": 20, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 59) }
+WENDIGO { &"nuit": 15, &"tactique": "absence", &"lieux": 19, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 61) }
+WENDIGO { &"nuit": 16, &"tactique": "rabat", &"lieux": 18, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 61) }
+WENDIGO { &"nuit": 17, &"tactique": "arbre", &"lieux": 18, &"refuges": 0, &"solitaires": 1, &"tirs": 6, &"feux": 1, &"secteur": (-123, 61) }
+WENDIGO { &"nuit": 18, &"tactique": "file", &"lieux": 20, &"refuges": 0, &"solitaires": 1, &"tirs": 10, &"feux": 2, &"secteur": (-123, 61) }
+WENDIGO { &"nuit": 19, &"tactique": "absence", &"lieux": 21, &"refuges": 0, &"solitaires": 1, &"tirs": 10, &"feux": 2, &"secteur": (-123, 61) }
+WENDIGO { &"nuit": 20, &"tactique": "file", &"lieux": 21, &"refuges": 0, &"solitaires": 1, &"tirs": 10, &"feux": 2, &"secteur": (-123, 61) }
+IA_WENDIGO Répartition { "arbre": 3, "affut": 2, "file": 6, "harde": 2, "leurre": 1, "rabat": 2, "absence": 4 }, secteurs 8, passages en cachette 120, pas perchés 1221
+IA_WENDIGO OK vingt décisions, aucune répétition immédiate
+IA_WENDIGO OK tactiques variées et nuit sans apparition
+IA_WENDIGO OK aucune information visuelle soutenue sur un joueur caché
+IA_WENDIGO OK aucun saut de position de plus de 4 m entre deux pas visibles de 200 ms
+IA_WENDIGO Coût décision, capteurs et guidage seuls, 70.44 µs en moyenne sur 52980 pas, rendu et IK exclus
+IA_WENDIGO BILAN 26/26 contrôles, erreurs=0
+OK  ia_wendigo
+
+=== peche ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- peche
+OK  deux biefs et le trou du lac
+OK  pas de lancer à distance
+OK  départ sans saut de position du banc 0
+OK  ombre et fuite du banc 0
+OK  poste de pêche accessible 0
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+Photo ignorée sans rendu : ligne
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 1
+OK  ombre et fuite du banc 1
+OK  poste de pêche accessible 1
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 2
+OK  ombre et fuite du banc 2
+OK  poste de pêche accessible 2
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  cuisson des trois filets
+OK  le poisson cuit nourrit
+OK  touche ratée hors délai
+OK  la marche libère les mains
+PECHE OK
+
+=== insectes ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- insectes
+OK  piqûre légère au bord de la source
+OK  un seul passage sonore sans boucle
+OK  essaim rendu
+OK  mouvement protecteur
+OK  fumée protectrice
+OK  colonne diurne inoffensive loin du marais
+OK  extinction nocturne loin de la source
+INSECTES OK
+WENDIGO { &"nuit": 1, &"tactique": "arbre", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+
+=== mains ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- mains
+Photo ignorée sans rendu : main-lampe-0
+Photo ignorée sans rendu : main-arc-0
+Photo ignorée sans rendu : main-arc-1
+Photo ignorée sans rendu : main-fusil-0
+Photo ignorée sans rendu : main-fusil-2
+Photo ignorée sans rendu : main-talkie-0
+
+=== talkie ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- talkie
+Photo ignorée sans rendu : talkie-lampe
+Photo ignorée sans rendu : talkie-arc
+Photo ignorée sans rendu : talkie-autre
+
+=== controle ===
+
+cerf 24 chutes, 13/11 flancs, pentes 0.0–36.9°, écart bassin max 10.1°, appuis min/max -1.6/-0.3 cm, bois min 2.7 cm, calcul max 1.94 ms, 0 écarts.
+sanglier 24 chutes, 12/12 flancs, pentes 0.0–35.9°, écart bassin max 5.4°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 1.59 ms, 0 écarts.
+loup 24 chutes, 12/12 flancs, pentes 0.0–36.9°, écart bassin max 11.1°, appuis min/max -1.0/-0.2 cm, bois min —, calcul max 1.84 ms, 0 écarts.
+renard 24 chutes, 12/12 flancs, pentes 0.0–35.5°, écart bassin max 6.0°, appuis min/max -2.8/1.1 cm, bois min —, calcul max 1.22 ms, 0 écarts.
+lievre 24 chutes, 12/12 flancs, pentes 1.1–36.6°, écart bassin max 5.1°, appuis min/max -0.8/1.8 cm, bois min —, calcul max 1.86 ms, 0 écarts.
+biche 24 chutes, 13/11 flancs, pentes 0.3–37.0°, écart bassin max 6.3°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 1.39 ms, 0 écarts.
+BILAN 144 morts, 0 hors tolérances.
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+
+=== debout ===
+
+DEBOUT cerf min=-3.5 cm max=-0.6 cm >4cm=0 / 128
+DEBOUT sanglier min=-2.8 cm max=-0.8 cm >4cm=0 / 128
+DEBOUT loup min=-3.7 cm max=1.5 cm >4cm=0 / 128
+DEBOUT renard min=-3.6 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT lievre min=-2.5 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT biche min=-1.8 cm max=0.9 cm >4cm=0 / 128
+BILAN 192 poses, 768 appuis, 0 hors tolérances.
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+
+=== foulee ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+Départ (10.94577, 57.47731, -157.5159) observateur à 3.37153649330139 m
+LIÈVRE 120 poses, 120 avec appui, plus longue suspension 0 images à 60 Hz. Hauteur du point bas en cm -5.3 à -0.6

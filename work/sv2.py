@@ -1,0 +1,13 @@
+def rep(f,*q):
+    t=open(f,encoding='utf8',newline='').read(); nl='\r\n' if '\r\n' in t else '\n'; t=t.replace('\r\n','\n')
+    for a,b in q: assert t.count(a)==1,(f,a[:90],t.count(a)); t=t.replace(a,b)
+    open(f,'w',encoding='utf8',newline='').write(t.replace('\n',nl))
+rep('jeu/scripts/foret_vivante.gd',("n.amount = 70","n.amount = 170"),("Color(.93, .96, 1., .34)","Color(.93, .96, 1., .13)"),("q.size = Vector2.ONE * .34","q.size = Vector2.ONE * .20"),("m.scale_max = 1.6","m.scale_max = 2.2"),("Vector3(.8, .12, .8)","Vector3(.95, .3, .95)"))
+rep('jeu/scripts/grottes.gd',("light_volumetric_fog_energy = 5.","light_volumetric_fog_energy = 16."))
+rep('jeu/outils/sauvage_film.gd',("arbre_a = _tronc(7.5)","arbre_a = _tronc(5.4)"),("R.couvert_par_sol(sol(a, 1.5), b + Vector3.UP * 1.)","R.couvert_par_sol(sol(a, 1.4), b + Vector3.UP * .35)"),
+("	voir(sol(c + d * 3.9, .62) + bouge(), c + Vector3.UP * .62, 38.)","	var a := sol(c + d * 3.9, .62)\n	a.y = clampf(a.y, w.global_position.y + .35, w.global_position.y + 1.15)\n	voir(a + bouge(), c + Vector3.UP * .62, 38.)"),
+("Vector3(a.x, maxf(P.monde.sol(a.x, a.z) + .55, w.global_position.y + .8), a.z)","Vector3(a.x, clampf(P.monde.sol(a.x, a.z) + .5, w.global_position.y + .5, w.global_position.y + 1.5), a.z)"),
+("	_tronc_pose(20.2)","	_tronc_pose(18.75)"),("lerpf(2.6, 1.5, smoothstep(0., 3., t)) + Vector3.UP * 1.3","lerpf(2.4, 1.25, smoothstep(0., 3., t)) + Vector3.UP * 1.55"),("pied + cote * .7 + Vector3.UP * 1.85","pied + cote * .62 + Vector3.UP * 1.9"),
+("		P.foret.tomber(w.global_position + Vector3.UP * 3.6)\n","		if int(t * 2.4) % 4 == 1: P.foret.tomber(w.global_position + Vector3.UP * 4.4)\n"),
+("	var d := (v.rotated(Vector3.UP, 2.05)).normalized()\n	voir(sol(arbre_a.pied + d * 4.6, .9) + bouge(), w.global_position + Vector3.UP * 1.3, 50.)","	if une(\"vue\"):\n		var m := 1e9\n		for i in 24:\n			var q := v.rotated(Vector3.UP, i * TAU / 24.)\n			var a := sol(arbre_a.pied + q * 4.2, 1.5)\n			var nt := absf(angle_difference(i * TAU / 24., 1.9)) + R.arbres_sur(a, arbre_a.pied, .5) * 3. + (4. if P.monde.interdit(a.x, a.z, .5) else 0.) + maxf(0., arbre_a.pied.y - a.y + 1.2) * 1.5\n			if nt < m: m = nt; fait[\"d\"] = q\n	var d: Vector3 = fait.d\n	voir(sol(arbre_a.pied + d * 4.2, 1.5) + bouge(), w.global_position + Vector3.UP * 1.25, 54.)"),
+("_moi(g.local_(23.6, 50.5, 1.4 + 3.4 * smoothstep(.6, 3.4, t)), dt, 2.)","_moi(g.local_(25.2, 46.6, 1.2 + 4.2 * smoothstep(.4, 3.4, t)), dt, 2.)"),("func _pose_cathedrale() -> void: _sous(27.2, 43.6, 24.4, 48.)","func _pose_cathedrale() -> void: _sous(20.6, 50.6, 25.2, 46.6)"),("_marche(Vector2(24.8, 47.6), 1.1, dt)","_marche(Vector2(23.6, 48.2), .8, dt)"))

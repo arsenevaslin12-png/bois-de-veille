@@ -1,0 +1,82 @@
+Vulkan 1.4.341 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3050
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+--- interieurs
+OBJETS ajoutés par lieu, hors mobilier initial et structures { "meules": 80, "tour": 30, "poste": 32, "station": 48, "chapelle": 12, "galerie": 18, "cabane": 25, "scierie": 15, "col": 14, "abandon": 14, "relais": 5, "hangar": 5 }
+USAGES { "lit": 4, "siege": 18, "table": 5, "coffre": 42, "etabli": 5, "sechoir": 1, "linge": 13, "corde": 16, "pomme": 12, "bois": 7, "lampe": 13, "ration": 32, "pile": 6 } • 174 ancrages
+OK  Usage présent lit
+OK  Usage présent lampe
+OK  Usage présent siege
+OK  Usage présent linge
+OK  Usage présent table
+OK  Usage présent etabli
+OK  Usage présent coffre
+OK  Usage présent sechoir
+OK  Usage présent pile
+OK  Usage présent ration
+OK  Usage présent corde
+OK  Usage présent bois
+MOBILIER meules { "séjour": 35, "dortoir": 32, "cuisine": 35 }
+OK  meules, 43 points utilisables
+OK  Limite de visibilité des accessoires meules
+MOBILIER tour { "tour": 40 }
+OK  tour, 16 points utilisables
+OK  Limite de visibilité des accessoires tour
+MOBILIER poste { "poste": 49 }
+OK  poste, 18 points utilisables
+OK  Limite de visibilité des accessoires poste
+MOBILIER station { "comptoir": 51, "réserve": 30 }
+OK  station, 39 points utilisables
+OK  Limite de visibilité des accessoires station
+MOBILIER cabane { "cabane": 32 }
+OK  cabane, 14 points utilisables
+OK  Limite de visibilité des accessoires cabane
+OK  Seuil · La table du refuge
+OK  Taille native (1920, 1080)
+OK  Enregistrer La table du refuge
+OK  Seuil · La cuisine
+OK  Taille native (1920, 1080)
+OK  Enregistrer La cuisine
+OK  Seuil · Le dortoir
+OK  Taille native (1920, 1080)
+OK  Enregistrer Le dortoir
+OK  Seuil · Le quart du matin
+OK  Taille native (1920, 1080)
+OK  Enregistrer Le quart du matin
+OK  Seuil · Fin de quart
+WENDIGO { &"nuit": 1, &"tactique": "affut", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+OK  Taille native (1920, 1080)
+OK  Enregistrer Fin de quart
+OK  Seuil · Les dossiers
+OK  Taille native (1920, 1080)
+OK  Enregistrer Les dossiers
+OK  Seuil · Le groupe
+WENDIGO { &"nuit": 2, &"tactique": "leurre", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+OK  Taille native (1920, 1080)
+OK  Enregistrer Le groupe
+OK  Seuil · Le comptoir
+OK  Taille native (1920, 1080)
+OK  Enregistrer Le comptoir
+OK  Seuil · La chapelle
+OK  Taille native (1920, 1080)
+OK  Enregistrer La chapelle
+OK  Seuil · La galerie
+OK  Taille native (1920, 1080)
+OK  Enregistrer La galerie
+OK  Seuil · Chez le chasseur
+OK  Taille native (1920, 1080)
+OK  Enregistrer Chez le chasseur
+OK  Taille native (1920, 1080)
+OK  Enregistrer Les pompes
+OK  Seuil · Le col
+OK  Taille native (1920, 1080)
+OK  Enregistrer Le col
+OK  Seuil · La scierie
+OK  Taille native (1920, 1080)
+OK  Enregistrer La scierie
+OK  Seuil · La maison haute
+OK  Taille native (1920, 1080)
+OK  Enregistrer La maison haute
+INTERIEURS OK

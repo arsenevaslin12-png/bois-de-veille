@@ -1,0 +1,47 @@
+=== histoires ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- histoires
+OK  Journal des trois parties
+HISTOIRES 100 tirages, 0 inaccessibles. Causes : {  }
+HISTOIRES 14 seuils (A*), 28 placements et gestes, vérités { "0": 16, "3": 17, "2": 16, "4": 17, "1": 18, "5": 16 }, rondes { "réserve": 100, "ligne": 100, "harde": 100, "secours": 100, "pièges": 100, "braises": 100, "sentier": 100, "colis": 100 }, scènes { "calme": 170, "detail": 300, "danger": 284, "repit": 265, "rencontre": 181 }
+HISTOIRES gestes des huit rondes : { "réserve": true, "ligne": true, "harde": true, "secours": true, "pièges": true, "braises": true, "sentier": true, "colis": true }
+HISTOIRES ressemblance sur 22 éléments de même rang (vérité, malle, trois indices, deux pièces, trois gardes, douze scènes). Les noms et les dates sont exclus.
+HISTOIRES 4950 paires 13.13 % ; consécutives 8.49 % ; maximale 59.09 % ; doublons 0
+OK  Cent parties sans blocage de placement ni double danger
+
+=== fins ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- fins
+FIN mine | Ouvrir la malle de secours → Dégager la trappe → Descendre dans la galerie | résultat mine  écran fin
+OK  Fin jouée : mine
+FIN moteur | Remplir le bidon → Ouvrir la malle de secours → Changer la bougie → Faire le plein et partir | résultat moteur  écran fin
+OK  Fin jouée : moteur
+FIN radio | Ouvrir la malle de secours → Relancer le groupe → Ressouder le contact → Transmettre la position → Allumer le feu de détresse → Faire fumer le deuxième feu → Guider les secours | résultat radio  écran fin
+OK  Fin jouée : radio
+FIN enquete | Lire le feuillet → Lire le feuillet → Lire le feuillet → Ouvrir la malle de secours → Relancer le groupe → Ressouder le contact → Transmettre les trois preuves | résultat enquete  écran fin
+OK  Fin jouée : enquete
+FIN pacte | Prendre les pansements → Laisser les pansements → Suivre les porteurs | résultat pacte  écran fin
+OK  Fin jouée : pacte
+FIN paix | Lire le feuillet → Lire le feuillet → Lire le feuillet → Prendre le dépôt → Rendre le collier | résultat paix  écran fin
+OK  Fin jouée : paix
+FIN degel | Dormir jusqu’au matin → Dormir jusqu’au matin → Dormir jusqu’au matin → Dormir jusqu’au matin → Passer le col à pied | résultat degel  écran fin
+OK  Fin jouée : degel
+WENDIGO { &"nuit": 1, &"tactique": "affut", &"lieux": 0, &"refuges": 0, &"solitaires": 0, &"tirs": 0, &"feux": 0, &"secteur": (-117, 67) }
+Chasse : mort ; santé après les tirs -46.0
+FIN chasse | Prendre le fusil → Tir → Tir → Tir → Tir → Clore le dossier | résultat chasse  écran fin
+OK  Fin jouée : chasse
+FIN cable | Prendre le fusible → Monter le fusible → Prendre la courroie → Monter la courroie → Démarrer le téléphérique | résultat   écran fin
+OK  Fin jouée : cable
+OK  Neuf issues, de la première action à l'écran de fin

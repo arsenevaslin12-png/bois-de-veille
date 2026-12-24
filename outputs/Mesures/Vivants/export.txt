@@ -1,0 +1,112 @@
+Exécutable de diffusion. Marche en 3D puis scénarios automatisés sans rendu.
+--- marche
+photo marche
+photo traces
+photo pieds
+--- peche
+OK  deux biefs et le trou du lac
+OK  pas de lancer à distance
+OK  départ sans saut de position du banc 0
+OK  ombre et fuite du banc 0
+OK  poste de pêche accessible 0
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 1
+OK  ombre et fuite du banc 1
+OK  poste de pêche accessible 1
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 2
+OK  ombre et fuite du banc 2
+OK  poste de pêche accessible 2
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  cuisson des trois filets
+OK  le poisson cuit nourrit
+OK  touche ratée hors délai
+OK  la marche libère les mains
+PECHE OK
+--- insectes
+OK  piqûre légère au bord de la source
+OK  un seul passage sonore sans boucle
+OK  essaim rendu
+OK  mouvement protecteur
+OK  fumée protectrice
+OK  colonne diurne inoffensive loin du marais
+OK  extinction nocturne loin de la source
+INSECTES OK
+--- ia_secte
+OK  guetteur voit devant lui
+OK  guetteur entend derrière lui sans voir
+OK  guetteur reçoit l’alerte
+OK  guetteur reprend une tâche
+OK  porteur voit devant lui
+OK  porteur entend derrière lui sans voir
+OK  porteur reçoit l’alerte
+OK  porteur reprend une tâche
+OK  marqueur voit devant lui
+OK  marqueur entend derrière lui sans voir
+OK  marqueur reçoit l’alerte
+OK  marqueur reprend une tâche
+OK  pisteur voit devant lui
+OK  pisteur entend derrière lui sans voir
+OK  pisteur reçoit l’alerte
+OK  pisteur reprend une tâche
+OK  meneuse voit devant lui
+OK  meneuse entend derrière lui sans voir
+OK  meneuse reçoit l’alerte
+OK  meneuse reprend une tâche
+OK  doute voit devant lui
+OK  doute entend derrière lui sans voir
+OK  doute reçoit l’alerte
+OK  doute reprend une tâche
+OK  guetteur en retrait
+OK  charge lâchée
+OK  ballot du porteur conservé au sol
+OK  meneuse au camp
+OK  avertissement unique avec tirage favorable
+OK  aide non répétée
+OK  le pisteur éteint sa lampe
+OK  un bruit suffit à interrompre la marque
+OK  la meneuse fuit la bête
+OK  aucun vol en rencontre pacifique
+OK  le pisteur prend une seule ration sous la contrainte
+OK  pas de harcèlement après un vol
+OK  le feu de fortune est étouffé après une menace
+OK  porte retenue brièvement pour couvrir la fuite
+OK  le verrou est libéré automatiquement
+IA_SECTE fin des contrôles
+SECTE OK six adultes, deux feux et trois billets
+SECTE OK activités sans feu rituel en journée
+SECTE OK itinéraire de 136.7 m
+SECTE OK 949 points du sentier vérifiés, obstacles=0 []
+SECTE OK veillée à la tombée du jour
+SECTE OK chant ponctuel mono de 13.14 s
+SECTE OK départ en file
+SECTE OK immobilité sous le faisceau
+SECTE OK reprise après extinction
+SECTE OK arrivée du marqueur au bas du perron
+SECTE OK aucun déplacement sous les yeux du joueur
+SECTE OK marque et offrande déplacée hors de vue
+SECTE OK effacement refusé à distance
+SECTE OK le Wendigo vise le refuge marqué
+SECTE OK action d’effacement accessible au seuil
+SECTE OK l’effacement détourne le Wendigo
+SECTE OK le billet de la clairière est atteignable
+SECTE OK lecture par le joueur concerné
+SECTE OK retour à la clairière sans recréer la marque
+SECTE OK matin silencieux, aucun dégât
+SECTE OK objets réinitialisés à la partie suivante
+SECTE BILAN 21/21 contrôles, erreurs=0

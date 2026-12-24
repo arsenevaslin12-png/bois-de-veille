@@ -1,0 +1,35 @@
+/work/reference-unity/
+/work/moteur/
+/work/godot-data/
+/work/*.log
+/work/tests/
+/work/vues/
+/work/interieurs/bruts/
+/work/interieurs/*.log
+/work/interieurs/blender*/
+/work/quotidien/
+/work/recit/
+/work/film/
+/work/**/__pycache__/
+/outputs/derniere-reponse.md
+/outputs/Bois de Veille/*.exe
+/outputs/Bois de Veille/*.pck
+/outputs/Captures/
+/outputs/*.mp4
+
+# Intermédiaires de production. Les sources et notices sont suivies.
+/work/comparer.sh
+/work/controle_cpu.sh
+/work/controle_acces.gd
+/work/torrent.gd
+/work/falaises/*.jpg
+/work/falaises/*.bin
+/work/falaises/*.gltf
+/work/falaises/positions.json
+/work/visages/*
+!/work/visages/*.py
+!/work/visages/sources.json
+!/work/visages/CREDITS.md
+!/work/visages/LICENCE-MAKEHUMAN.md
+/work/betes7/avant/
+/work/grottes/*.avant.bin

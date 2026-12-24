@@ -1,0 +1,65 @@
+{
+  "initial": {
+    "denivele_m": 101.673,
+    "pente_moyenne_deg": 15.199,
+    "pente_moyenne_pourcent": 27.801,
+    "surface_plus_de_45_deg_pct": 0.108,
+    "percentile_90_deg": 25.745
+  },
+  "final": {
+    "denivele_m": 154.718,
+    "pente_moyenne_deg": 27.956,
+    "pente_moyenne_pourcent": 59.632,
+    "surface_plus_de_45_deg_pct": 12.789,
+    "percentile_90_deg": 47.611
+  },
+  "final_a_1m": {
+    "denivele_m": 154.615,
+    "pente_moyenne_deg": 27.267,
+    "pente_moyenne_pourcent": 57.185,
+    "surface_plus_de_45_deg_pct": 11.54,
+    "percentile_90_deg": 46.463
+  },
+  "axes": [
+    {
+      "voie": 0,
+      "longueur_m": 549.17,
+      "pente_max_deg": 17.9
+    },
+    {
+      "voie": 1,
+      "longueur_m": 193.29,
+      "pente_max_deg": 20.56
+    },
+    {
+      "voie": 2,
+      "longueur_m": 199.08,
+      "pente_max_deg": 37.32
+    },
+    {
+      "voie": 3,
+      "longueur_m": 182.86,
+      "pente_max_deg": 34.57
+    },
+    {
+      "voie": 4,
+      "longueur_m": 87.32,
+      "pente_max_deg": 14.17
+    },
+    {
+      "voie": 5,
+      "longueur_m": 110.87,
+      "pente_max_deg": 23.61
+    },
+    {
+      "voie": 6,
+      "longueur_m": 153.54,
+      "pente_max_deg": 34.55
+    }
+  ],
+  "torrent": {
+    "longueur_m": 469.23,
+    "chute_m": 121.17,
+    "seuils": 10
+  }
+}

@@ -1,0 +1,154 @@
+Deux processus sur le même PC. Premier passage avec rendu. Dernier passage sans rendu, avec contrôle du fil après ferrage. Les appels utilisent des sifflements fournis.
+
+hote.txt
+OK     partie ouverte
+OK     un invité arrive
+OK     l'invité est près de moi
+OK     il bande son arc
+OK     sa flèche part chez moi
+OK     il prend le fusible
+OK     je le relève
+OK     silence décidé par l’hôte
+OK     procession visible côté hôte
+OK     deux variantes dans la partie
+OK     arbre abattu par l’invité
+OK     l’invité porte trois rondins
+OK     abri partagé
+OK     rondin déposé
+OK     ligne de l’invité visible chez l’hôte
+OK     touche décidée chez l’hôte
+OK     prise et stock côté hôte
+OK     filet côté hôte
+OK     l'invité est parti proprement
+
+invite.txt
+OK     partie trouvée toute seule
+OK     la partie commence
+OK     j'ai le fusible
+OK     je tombe
+OK     on me relève
+OK     je vois le Wendigo
+OK     les oiseaux se taisent chez l’invité
+OK     la nuit est la même
+OK     procession visible côté invité
+OK     position de la porte partagée
+OK     fusible déposé
+OK     pile de bois après la chute
+OK     transport synchronisé
+OK     emplacement proposé par le jeu
+OK     deux rondins consommés pour l’abri
+OK     dernier rondin posé
+OK     six décisions répliquées
+OK     bancs répliqués et tactique reçue
+OK     canne reçue
+OK     touche reçue
+OK     prise et stock côté invité
+OK     filet côté invité
+
+voix-hote.log
+OK   Entrée audio inactive et imitation refusée par défaut
+OK   Écoute sur 127.0.0.1
+OK   Deux copies connectées
+OK   Choix reçu par l'hôte
+OK   Refus individuel reçu
+OK   Deux curseurs dans la pause
+OK   Grain coupé et teinte réglée indépendamment
+OK   Teinte coupée
+OK   Trajet acoustique conforme à la géométrie
+OK   Confirmation invitée – siffler
+OK   Lecture en progression à 3 m
+OK   Filtrage correspondant à la cloison
+OK   Trajet acoustique conforme à la géométrie
+OK   Confirmation invitée – siffler
+OK   Lecture en progression à 23 m
+OK   Filtrage correspondant à la cloison
+OK   Trajet acoustique conforme à la géométrie
+OK   Confirmation invitée – siffler
+OK   Lecture en progression à 3 m
+OK   Filtrage correspondant à la cloison
+OK   Atténuation réellement mixée avec la distance
+OK   Atténuation réellement mixée derrière le mur
+OK   Aucun appel imitable après refus
+OK   Retour à l'écran de fin
+OK   Choix et appels effacés en fin de partie
+OK   Confirmation invitée – accepter
+OK   Accord distinct avant la deuxième manche
+OK   Confirmation invitée – siffler
+OK   Sifflement éligible après accord
+OK   Imitation déclenchée de nuit par la phase de guet
+OK   Source déplacée à l'opposé du Wendigo, tonalité infléchie
+OK   Appel consommé après imitation
+OK   Confirmation invitée – entendu
+OK   Plafond de trois leurres par manche, repli sans nouvelle prise
+OK   Confirmation invitée – siffler
+OK   Nouvel appel présent avant déconnexion
+OK   Départ de l'invité
+OK   Appel, lecteur et choix de l'invité effacés
+OK   Aucun événement ni accord repris en solo
+OK   La pause solo arrête la simulation
+OK   Échap rend la main en solo
+OK   Aucun leurre lancé de jour
+OK   Repli nocturne en solo
+OK   Son familier embarqué choisi sans donnée vocale
+BILAN hote erreurs=0 • enregistrements CC0 prédéfinis, aucun microphone
+
+voix-invite.log
+OK   Entrée audio inactive et imitation refusée par défaut
+OK   Partie retrouvée en boucle locale
+OK   Première manche
+OK   Fin reçue
+OK   Aucun choix ni lecteur conservé
+OK   Option individuelle de revanche
+OK   Choix par le bouton
+OK   Deuxième manche
+OK   Même événement côté invité
+OK   Plafond confirmé côté invité
+OK   Purge locale à la sortie
+BILAN invite erreurs=0 • enregistrements CC0 prédéfinis, aucun microphone
+
+reseau-leger/hote.txt
+OK     partie ouverte
+OK     un invité arrive
+OK     l'invité est près de moi
+OK     il bande son arc
+OK     sa flèche part chez moi
+OK     il prend le fusible
+OK     je le relève
+OK     silence décidé par l’hôte
+OK     procession visible côté hôte
+OK     deux variantes dans la partie
+OK     arbre abattu par l’invité
+OK     l’invité porte trois rondins
+OK     abri partagé
+OK     rondin déposé
+OK     ligne de l’invité visible chez l’hôte
+OK     touche décidée chez l’hôte
+OK     prise et stock côté hôte
+OK     remontée de la truite chez l’hôte
+OK     filet côté hôte
+OK     l'invité est parti proprement
+
+reseau-leger/invite.txt
+OK     partie trouvée toute seule
+OK     la partie commence
+OK     j'ai le fusible
+OK     je tombe
+OK     on me relève
+OK     je vois le Wendigo
+OK     les oiseaux se taisent chez l’invité
+OK     la nuit est la même
+OK     procession visible côté invité
+OK     position de la porte partagée
+OK     fusible déposé
+OK     pile de bois après la chute
+OK     transport synchronisé
+OK     emplacement proposé par le jeu
+OK     deux rondins consommés pour l’abri
+OK     dernier rondin posé
+OK     six décisions répliquées
+OK     bancs répliqués et tactique reçue
+OK     canne reçue
+OK     touche reçue
+OK     prise et stock côté invité
+OK     remontée de la truite chez l’invité
+OK     filet côté invité

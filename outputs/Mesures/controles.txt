@@ -1,0 +1,298 @@
+[trajet.log]
+route de 409 points : arrivé au point 401, blocages 0
+sentier de 158 points : arrivé au point 150, blocages 0
+sentier de 163 points : arrivé au point 155, blocages 0
+sentier de 151 points : arrivé au point 143, blocages 0
+sentier de 71 points : arrivé au point 63, blocages 0
+sentier de 91 points : arrivé au point 83, blocages 0
+sentier de 128 points : arrivé au point 120, blocages 0
+
+[cpu-trajet.log]
+route de 409 points : arrivé au point 401, blocages 0
+sentier de 158 points : arrivé au point 150, blocages 0
+sentier de 163 points : arrivé au point 155, blocages 0
+sentier de 151 points : arrivé au point 143, blocages 0
+sentier de 71 points : arrivé au point 63, blocages 0
+sentier de 91 points : arrivé au point 83, blocages 0
+sentier de 128 points : arrivé au point 120, blocages 0
+
+[partie.log]
+gare en 0.0 s : Démarrer le téléphérique  y 0.29
+fini true en jeu false
+
+[gibier.log]
+OK  feu de camp allumé
+cuite, faim 30 → 75
+OK  dépeçage, cuisson et repas
+Wendigo, vie 260.0 → 183.5, état fuit
+OK  dégâts du fusil
+
+[nuit.log]
+fin de la nuit : fini true mort true vie 0 heure 8.5
+
+[cpu-survie.log]
+OK  sapin accessible
+OK  chute et création d’une pile
+OK  interaction bois
+OK  transport des trois rondins
+OK  dépôt
+OK  interaction bois
+OK  emplacement d’abri valide
+OK  interaction batir
+OK  abri construit, un rondin restant
+Abri (23.0, 55.7359, -57.85)
+OK  entrée à pied et protection du froid
+OK  sortie à pied
+OK  interaction bois
+OK  emplacement de feu valide
+OK  interaction batir
+OK  foyer allumé et chaleur reçue
+OK  nouvelle partie, forêt et foyers restaurés
+
+[cpu-instinct.log]
+OK  emplacements de repos praticables pour les 27 animaux
+OK  la harde relève la tête
+OK  fuite de groupe à partir d'une biche
+OK  le loup suit le sang malgré une piste plus proche
+OK  meute sur la même voie
+OK  le lièvre détale devant le renard
+OK  mulotage
+OK  fouissage animé
+OK  la neige est retournée
+OK  prédateur et gibier fuient le Wendigo
+
+[commande-garde.log]
+OK départ sans carte ni zoom
+OK zoom indisponible avant la prise
+OK carte disponible, maintien de M
+OK carte rangée
+OK jumelles en main, angle 19.00°
+OK retour à la vue normale, angle 75.92°
+OK filtre absent à zéro
+OK teinte indépendante
+OK grain indépendant
+GARDE erreurs=0
+
+[export/batiments.log]
+BAT OK tour entrée (y=122.85)
+BAT OK tour ouverture par E
+BAT OK quatre volées, arrivée au plancher
+BAT OK mobilier de garde
+BAT OK tour sortie
+BAT OK tour fermeture par E
+BAT OK poste entrée (y=130.53)
+BAT OK poste ouverture par E
+BAT OK poste équipé
+BAT OK poste sortie
+BAT OK poste fermeture par E
+BAT OK station entrée (y=121.61)
+BAT OK station ouverture par E
+BAT OK station sortie
+BAT OK station fermeture par E
+BAT OK chapelle entrée (y=101.55)
+BAT OK chapelle ouverture par E
+BAT OK chapelle sortie
+BAT OK chapelle fermeture par E
+BAT OK galerie entrée (y=76.21)
+BAT OK galerie sortie
+BAT OK cabane entrée (y=113.33)
+BAT OK cabane ouverture par E
+BAT OK cabane sortie
+BAT OK cabane fermeture par E
+BAT OK latrines entrée (y=121.03)
+BAT OK latrines ouverture par E
+BAT OK latrines sortie
+BAT OK latrines fermeture par E
+BAT OK hangar entrée (y=112.19)
+BAT OK hangar sortie
+BAT OK relais entrée (y=110.37)
+BAT OK relais ouverture par E
+BAT OK relais sortie
+BAT OK relais fermeture par E
+BAT OK action jumelles
+BAT OK action poele
+BAT OK action radio
+BAT OK action cles
+BAT OK action tiroir
+BAT OK action generateur
+BAT OK action ration
+BAT OK action relais
+BAT OK reprise de l'objectif téléphérique
+BAT OK Wendigo galerie entrée
+BAT OK Wendigo galerie sortie
+BAT OK Wendigo hangar entrée
+BAT OK Wendigo hangar sortie
+BAT OK porte retrouvée ouverte hors du regard
+BAT OK extinction de la lueur regardée
+BAT OK empreintes humaines à l'aube
+BILAN BATIMENTS 0 erreurs
+
+[export/ronde.log]
+RONDE OK tour carte
+RONDE OK tour jumelles
+RONDE OK tour radio
+RONDE OK tour poele
+RONDE OK poste cles
+RONDE OK poste tiroir
+RONDE OK poste generateur
+RONDE OK poste cachette
+RONDE OK station ration
+RONDE OK relais relais
+RONDE OK chapelle registre
+RONDE OK galerie fleches
+RONDE OK cabane munitions
+RONDE OK hangar buches
+OK  quatorze actions de garde et de ravitaillement par E
+
+[export/secte.log]
+SECTE OK quatre marcheurs, deux feux et trois billets
+SECTE OK clairière déserte en journée
+SECTE OK itinéraire de 136.7 m
+SECTE OK 949 points du sentier vérifiés, obstacles=0 []
+SECTE OK veillée à la tombée du jour
+SECTE OK chant ponctuel mono de 13.14 s
+SECTE OK départ en file
+SECTE OK immobilité sous le faisceau
+SECTE OK reprise après extinction
+SECTE OK arrivée au bas du perron
+SECTE OK aucun déplacement sous les yeux du joueur
+SECTE OK marque et offrande déplacée hors de vue
+SECTE OK effacement refusé à distance
+SECTE OK le Wendigo vise le refuge marqué
+SECTE OK action d’effacement accessible au seuil
+SECTE OK l’effacement détourne le Wendigo
+SECTE OK le billet de la clairière est atteignable
+SECTE OK lecture par le joueur concerné
+SECTE OK retour à la clairière sans recréer la marque
+SECTE OK matin silencieux, aucun dégât
+SECTE OK objets réinitialisés à la partie suivante
+SECTE BILAN 21/21 contrôles, erreurs=0
+
+[hote.txt]
+OK     partie ouverte
+OK     un invité arrive
+OK     l'invité est près de moi
+OK     il bande son arc
+OK     sa flèche part chez moi
+OK     il prend le fusible
+OK     je le relève
+OK     silence décidé par l’hôte
+OK     procession visible côté hôte
+OK     deux variantes dans la partie
+OK     arbre abattu par l’invité
+OK     l’invité porte trois rondins
+OK     abri partagé
+OK     rondin déposé
+OK     l'invité est parti proprement
+
+[voix-hote.log]
+OK   Entrée audio inactive et imitation refusée par défaut
+Mesure sortie – distance=3 m, cloison=false, niveau=-24.04 dBFS
+Mesure sortie – distance=23 m, cloison=false, niveau=-51.60 dBFS
+Mesure sortie – distance=3 m, cloison=true, niveau=-40.14 dBFS
+OK   Aucun appel imitable après refus
+OK   Choix et appels effacés en fin de partie
+OK   Plafond de trois leurres par manche, repli sans nouvelle prise
+OK   Appel, lecteur et choix de l'invité effacés
+BILAN hote erreurs=0 • enregistrements CC0 prédéfinis, aucun microphone
+
+[invite.txt]
+OK     partie trouvée toute seule
+OK     la partie commence
+OK     j'ai le fusible
+OK     je tombe
+OK     on me relève
+OK     je vois le Wendigo
+OK     les oiseaux se taisent chez l’invité
+OK     la nuit est la même
+OK     procession visible côté invité
+OK     position de la porte partagée
+OK     fusible déposé
+OK     pile de bois après la chute
+OK     transport synchronisé
+Aperçu de l’abri validé à (23.0, 55.24841, -55.0)
+OK     emplacement proposé par le jeu
+OK     deux rondins consommés pour l’abri
+OK     dernier rondin posé
+
+[voix-invite.log]
+OK   Entrée audio inactive et imitation refusée par défaut
+OK   Plafond confirmé côté invité
+OK   Purge locale à la sortie
+BILAN invite erreurs=0 • enregistrements CC0 prédéfinis, aucun microphone
+
+[export/jeu.log]
+photo marche
+photo traces
+photo pieds
+photo chasse
+photo depece
+OK  feu de camp allumé
+photo cuisine
+cuite, faim 30 → 75
+OK  dépeçage, cuisson et repas
+OK  dégâts du fusil
+
+[export/chasse.log]
+APPARITION cerf images=35 max_ms=24.003 photo_incluse
+APPARITION sanglier images=33 max_ms=25.558 photo_incluse
+APPARITION loup images=34 max_ms=23.791 photo_incluse
+APPARITION renard images=33 max_ms=24.309 photo_incluse
+APPARITION lievre images=33 max_ms=23.706 photo_incluse
+
+[fluidite.log]
+camp : 80 images/s, 7988 k triangles
+meules : 101 images/s, 4326 k triangles
+col : 104 images/s, 5499 k triangles
+scierie : 94 images/s, 5787 k triangles
+tour : 98.9 images/s, 6443 k triangles
+
+[ambiance/mesure.log]
+PROTOCOLE (1600, 900) echelle=0.69999998807907 qualite=1
+MESURE decor max=14.969 frame=7 moyenne=11.386 ips=87.8 GPU=11.19 dessin=5.41 process=15.85 compil=0
+MESURE cerf max=15.356 frame=5 moyenne=10.880 ips=91.9 GPU=10.72 dessin=5.24 process=14.57 compil=0
+PHOTO cerf lecture_ms=10.211 png_ms=409.86
+MESURE cerf-sans_ombre max=11.705 frame=30 moyenne=10.776 ips=92.8 GPU=10.63 dessin=5.22 process=257.88 compil=0
+MESURE sanglier max=11.769 frame=20 moyenne=10.794 ips=92.6 GPU=10.67 dessin=5.16 process=12.63 compil=0
+PHOTO sanglier lecture_ms=10.003 png_ms=442.177
+MESURE sanglier-sans_ombre max=13.787 frame=28 moyenne=10.852 ips=92.1 GPU=10.62 dessin=5.38 process=469.69 compil=0
+MESURE loup max=15.924 frame=29 moyenne=11.134 ips=89.8 GPU=10.74 dessin=5.66 process=75.58 compil=0
+PHOTO loup lecture_ms=10.472 png_ms=442.019
+MESURE loup-sans_ombre max=13.740 frame=27 moyenne=10.817 ips=92.4 GPU=10.62 dessin=5.48 process=359.57 compil=0
+MESURE renard max=15.779 frame=57 moyenne=10.998 ips=90.9 GPU=10.66 dessin=5.71 process=13.96 compil=0
+PHOTO renard lecture_ms=9.98 png_ms=445.595
+MESURE renard-sans_ombre max=14.127 frame=29 moyenne=11.115 ips=90.0 GPU=10.63 dessin=5.82 process=474.12 compil=0
+MESURE lievre max=16.388 frame=75 moyenne=11.233 ips=89.0 GPU=10.65 dessin=6.01 process=106.62 compil=0
+PHOTO lievre lecture_ms=10.28 png_ms=432.77
+MESURE lievre-sans_ombre max=11.431 frame=20 moyenne=10.782 ips=92.7 GPU=10.66 dessin=5.13 process=421.85 compil=0
+
+[vie.log]
+OK  10 points tirés avant observation
+VIE BILAN 20/20, mouvements=103 gibier=6 sons=41 pire intervalle=18.08s / mur=141.063
+OK  20 fenêtres de 30 secondes animées sans prédateur surnaturel
+OK  Wendigo à proximité, interruption des voix et aucun nouvel appel pendant 21 s
+OK  retour des oiseaux après la fuite du Wendigo
+
+[chutes-controle.log]
+cerf 24 chutes, 13/11 flancs, pentes 0.0–36.9°, écart bassin max 10.1°, appuis min/max -1.6/-0.3 cm, bois min 2.7 cm, calcul max 1.95 ms, 0 écarts.
+sanglier 24 chutes, 12/12 flancs, pentes 0.0–35.9°, écart bassin max 5.4°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 1.24 ms, 0 écarts.
+loup 24 chutes, 12/12 flancs, pentes 0.0–36.9°, écart bassin max 11.1°, appuis min/max -1.0/-0.2 cm, bois min —, calcul max 1.22 ms, 0 écarts.
+renard 24 chutes, 12/12 flancs, pentes 0.0–35.5°, écart bassin max 6.0°, appuis min/max -2.8/1.1 cm, bois min —, calcul max 0.94 ms, 0 écarts.
+lievre 24 chutes, 12/12 flancs, pentes 1.1–36.6°, écart bassin max 5.1°, appuis min/max -0.8/1.8 cm, bois min —, calcul max 1.71 ms, 0 écarts.
+biche 24 chutes, 13/11 flancs, pentes 0.3–37.0°, écart bassin max 6.3°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 1.48 ms, 0 écarts.
+BILAN 144 morts, 0 hors tolérances.
+
+[chutes-debout.log]
+DEBOUT cerf min=-3.5 cm max=-0.6 cm >4cm=0 / 128
+DEBOUT sanglier min=-2.8 cm max=-0.8 cm >4cm=0 / 128
+DEBOUT loup min=-3.7 cm max=1.5 cm >4cm=0 / 128
+DEBOUT renard min=-3.6 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT lievre min=-2.5 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT biche min=-1.8 cm max=0.9 cm >4cm=0 / 128
+BILAN 192 poses, 768 appuis, 0 hors tolérances.
+
+[clairiere.log]
+Clairière, 3 cervidés, 90 poses mesurées, 0 écart(s).
+
+[chutes-foulee.log]
+LIÈVRE 120 poses, 120 avec appui, plus longue suspension 0 images à 60 Hz. Hauteur du point bas en cm -5.3 à -0.6

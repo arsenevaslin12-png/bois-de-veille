@@ -1,0 +1,32 @@
+RTX 3050 • 1 600 × 900 • échelle 70 % • qualité moyenne • synchronisation verticale désactivée
+Coût CPU du groupe et de la boucle de décision, déplacements et animation inclus.
+
+camp : 76 images/s, 8109 k triangles
+COUT camp 89 images, moyenne 0.653 ms, pic 2.26 ms
+meules : 110 images/s, 4244 k triangles
+COUT meules 89 images, moyenne 0.624 ms, pic 2.381 ms
+col : 102 images/s, 6234 k triangles
+COUT col 89 images, moyenne 0.797 ms, pic 18.198 ms
+scierie : 90 images/s, 5781 k triangles
+COUT scierie 89 images, moyenne 0.345 ms, pic 0.604 ms
+tour : 97.6 images/s, 6476 k triangles
+COUT tour 89 images, moyenne 0.675 ms, pic 2.388 ms
+
+Cadence par animal, lecture des pixels et écriture PNG mesurées à part.
+PROTOCOLE (1600, 900) echelle=0.69999998807907 qualite=1
+MESURE decor max=14.096 frame=73 moyenne=10.882 ips=91.9 GPU=10.69 dessin=5.39 process=14.14 compil=0
+MESURE cerf max=13.475 frame=87 moyenne=10.810 ips=92.5 GPU=10.63 dessin=5.45 process=19.57 compil=0
+PHOTO cerf lecture_ms=11.292 png_ms=420.586
+MESURE cerf-sans_ombre max=13.300 frame=9 moyenne=10.914 ips=91.6 GPU=10.59 dessin=5.59 process=326.61 compil=0
+MESURE sanglier max=14.123 frame=70 moyenne=11.251 ips=88.9 GPU=11.15 dessin=5.12 process=14.65 compil=0
+PHOTO sanglier lecture_ms=9.333 png_ms=412.552
+MESURE sanglier-sans_ombre max=11.468 frame=2 moyenne=10.652 ips=93.9 GPU=10.54 dessin=5.14 process=440.21 compil=0
+MESURE loup max=13.759 frame=41 moyenne=10.789 ips=92.7 GPU=10.64 dessin=5.21 process=106.57 compil=0
+PHOTO loup lecture_ms=10.443 png_ms=412.586
+MESURE loup-sans_ombre max=11.335 frame=32 moyenne=10.719 ips=93.3 GPU=10.60 dessin=5.09 process=443.02 compil=0
+MESURE renard max=11.448 frame=37 moyenne=10.712 ips=93.3 GPU=10.60 dessin=5.15 process=13.90 compil=0
+PHOTO renard lecture_ms=10.33 png_ms=416.597
+MESURE renard-sans_ombre max=11.374 frame=17 moyenne=10.665 ips=93.8 GPU=10.56 dessin=5.06 process=350.35 compil=0
+MESURE lievre max=11.890 frame=87 moyenne=10.720 ips=93.3 GPU=10.59 dessin=5.13 process=197.09 compil=0
+PHOTO lievre lecture_ms=10.398 png_ms=419.985
+MESURE lievre-sans_ombre max=14.345 frame=36 moyenne=11.489 ips=87.0 GPU=11.38 dessin=5.10 process=448.88 compil=0

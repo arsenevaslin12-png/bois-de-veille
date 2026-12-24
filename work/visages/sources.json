@@ -1,0 +1,127 @@
+[
+  {
+    "nom": "base.obj",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/3dobjs/base.obj",
+    "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+  },
+  {
+    "nom": "african-male-old.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/african-male-old.target",
+    "sha256": "59ec94956b3525dbb30238d1239b2bce52adc3bfae091f12cd85d2570aa1933c"
+  },
+  {
+    "nom": "african-male-young.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/african-male-young.target",
+    "sha256": "894abc1fbb3d28543a51fef16f89d5d4bdf9aa2e1534413339811a3d47818b7d"
+  },
+  {
+    "nom": "caucasian-male-young.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/caucasian-male-young.target",
+    "sha256": "70e228ba7164737dae664454394536fc5935fa48d333c1a97d77e2dc6eacc5f5"
+  },
+  {
+    "nom": "caucasian-male-old.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/caucasian-male-old.target",
+    "sha256": "b0d2b1d58cba0358af59833740e70229265f7da1c20a11240f4123b7192cfd6d"
+  },
+  {
+    "nom": "asian-male-young.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/asian-male-young.target",
+    "sha256": "ed2e8c191cb6b87b4a2d97c80486acb2604fa549316c7aa2a738a5d5a14334dc"
+  },
+  {
+    "nom": "asian-male-old.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/asian-male-old.target",
+    "sha256": "36dc5a3a135ded33885e814806b0e3668ca5bf44bddcebdee48ae75ae68bc3d3"
+  },
+  {
+    "nom": "low-poly.mhclo",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/eyes/low-poly/low-poly.mhclo",
+    "sha256": "68582e28e9176cba7cfcf35208f671b6201b8d1bc95c32decff61a3160ec34d8"
+  },
+  {
+    "nom": "low-poly.obj",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/eyes/low-poly/low-poly.obj",
+    "sha256": "783fe1e6331162c876520b4c2bed7a8ca06354ca15497e8ebd68bb1b59f4d3de"
+  },
+  {
+    "nom": "head-rectangular.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-rectangular.target",
+    "sha256": "bbfcbd4d6334df18515e73abb707b8a948adb74e0aba88a728c8e146dd5f4e4b"
+  },
+  {
+    "nom": "head-square.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-square.target",
+    "sha256": "001d0d135d964daf4ad99ba46a0f77c5bc2378f04e53c2b5a20242ab19cbf265"
+  },
+  {
+    "nom": "head-round.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-round.target",
+    "sha256": "bd96b745b19432ac838f15438aa87e9002f597e59353861721e12e6da0f2c625"
+  },
+  {
+    "nom": "head-diamond.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-diamond.target",
+    "sha256": "7072c718c8476ca38d6758fb7531fd945612d51acdca6555da8a8f770284c41d"
+  },
+  {
+    "nom": "head-fat-incr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-fat-incr.target",
+    "sha256": "075d18cdfea9e781ae0152132bfea97ea9b901ffdece8d5e6866cb1744f10056"
+  },
+  {
+    "nom": "head-fat-decr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/head/head-fat-decr.target",
+    "sha256": "00473b6069f9cf6c05a2f1fd0c0bae20bb4ec45e9552bb5695f1d1533f3cc119"
+  },
+  {
+    "nom": "nose-curve-convex.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/nose/nose-curve-convex.target",
+    "sha256": "3426e9a53c65962bc75b25aae04759a03e818d708bc5445ffc4dfb812497a7ca"
+  },
+  {
+    "nom": "nose-point-down.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/nose/nose-point-down.target",
+    "sha256": "decda7e7827d53f0906663d10ff6ee0173d501b8f3bf30dda3540e4465fa6021"
+  },
+  {
+    "nom": "nose-scale-horiz-incr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/nose/nose-scale-horiz-incr.target",
+    "sha256": "cc319e3ddb0523fa2b563dcfc840cf2f915a890abe5612009a0becebecd3c5ae"
+  },
+  {
+    "nom": "chin-width-incr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/chin/chin-width-incr.target",
+    "sha256": "deef506bfe1883d9d4c38667332c9970785226566efbae4724fd3d60c02efcf4"
+  },
+  {
+    "nom": "chin-prominent-incr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/chin/chin-prominent-incr.target",
+    "sha256": "d2493ca5f69aabeb8557d77a56c49cfcf2062ff90c0cad03073d87990d11448b"
+  },
+  {
+    "nom": "chin-height-incr.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/chin/chin-height-incr.target",
+    "sha256": "8b13d4a1e0f4b105cb51a346cd8a3618c9349e620d0197cc442905e83de8ae53"
+  },
+  {
+    "nom": "eyebrows-angle-down.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/eyebrows/eyebrows-angle-down.target",
+    "sha256": "ec30979a4b998f4054f0d72c8e7e3b204ca12417f07e02669f4f8c8566f8e4f6"
+  },
+  {
+    "nom": "eyebrows-angle-up.target",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/eyebrows/eyebrows-angle-up.target",
+    "sha256": "a4b1ff8c5cd7df8d08bba55ccc5de773c120719c7f6c4791e78ade3651f1c2aa"
+  },
+  {
+    "nom": "skins02.zip",
+    "url": "https://files.makehumancommunity.org/asset_packs/skins02/skins02_cc0.zip",
+    "sha256": "1613f1ef3afca53094511d26620ed7cf1d2dedc29ed3d384d60bdebe250698ae"
+  },
+  {
+    "nom": "LICENCE-MAKEHUMAN.md",
+    "url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/LICENSE.ASSETS.md",
+    "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c"
+  }
+]

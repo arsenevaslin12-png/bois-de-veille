@@ -1,0 +1,155 @@
+BOIS DE VEILLE
+La première nuit • Édition Windows du 24 décembre 2026
+
+JOUER
+
+Ouvre « Bois de Veille.exe ». Garde le .pck et les notices dans le même dossier.
+Si Windows le demande, autorise le jeu sur le réseau privé.
+
+POUR COMMENCER
+
+Tu prends la garde au chalet des Meules. Ton travail du jour s'affiche en haut à gauche. Suis le repère, approche-toi et maintiens E sur l'objet. Tab fait défiler les gestes possibles à portée. Le soir, garde du bois, de l'eau et un toit à proximité.
+
+Avec N, tu peux changer de cap en route. Ta ronde et l'enquête restent ouvertes. Les lieux du fusible, de la courroie, des billets et de la malle changent selon la partie. Le premier billet ne dit pas toujours la vérité.
+
+Tu peux réparer le téléphérique, descendre par la mine, partir en motoneige ou guider les secours avec la radio et deux feux. Tu peux aussi aider les porteurs, les dénoncer, apaiser la bête, la chasser puis consigner sa mort au poste, ou tenir quatre nuits et franchir le col.
+
+COMMANDES SUR CLAVIER AZERTY
+
+ZQSD marcher • Maj courir • C s'accroupir • Espace sauter • Souris regarder
+E maintenir pour agir • Tab choisir une autre action proche • N changer d'objectif
+I maintenir pour consulter ton état et tes réserves • H manger • Y boire
+1 lampe ou torche • F allumer ou remplacer les piles épuisées
+2 arc • 3 fusil si trouvé • Clic gauche tirer ou ferrer • Clic droit viser • R recharger
+J jumelles • M maintenir pour lire la carte après l'avoir trouvée à la tour
+  X parler à proximité • W talkie, en maintenant la touche si le micro est activé
+G déposer un chargement ou laisser un appât • V choisir un feu ou un abri avec les rondins
+V déchausser les skis quand tu glisses
+Échap ouvrir le menu, régler la qualité ou sauvegarder. En réseau, le monde continue.
+
+VIVRE AU REFUGE
+
+Quand la gourde est vide, utilise Y dehors dans la neige puis E près du feu pour la faire fondre. Fais cuire la viande et le poisson ou suspends les portions au séchoir du chalet. Devant une veste ou près du feu, E permet aussi de sécher tes habits mouillés.
+
+Avec un rondin en main, K donne du petit bois. Les mains libres, U choisit une recette et K la fabrique. Essaie la planche, l'attelle, les raquettes, la torche, le collet ou la ficelle. Le collet se pose sur un replat dehors.
+
+Près du feu, L remet du bois et Maj + L couvre les braises. Face à une porte, L barricade, décloue ou répare. Maj + L force la serrure. Fouille les caisses et les valises pour trouver de la corde et des piles.
+
+Maintiens E près d'un lit ou dans un abri pour dormir. De jour, tu peux te reposer jusqu'à deux heures. La nuit, tu te réveilles à 7 h 15. Si la bête est tout près, il faut d'abord la semer.
+
+REPRENDRE UNE GARDE
+
+La nouvelle journée déclenche une sauvegarde. Tu peux aussi choisir Échap puis Sauvegarder. Au titre, choisis Continuer seul. Une nouvelle sauvegarde remplace celle du même mode et garde une copie de secours.
+
+À deux, trois ou quatre sur le même réseau, utilisez la même version. L'hôte choisit Créer une partie et les autres Rejoindre. Pour reprendre, reconnectez-vous dans le même ordre pour retrouver vos sacs. L'hôte choisit Reprendre la garde. Pour passer la nuit, les survivants doivent tous demander à dormir dans les 45 secondes et rester à leur couchage.
+
+Le PC de l'hôte conserve le monde, les choix et les places des joueurs. Les noms et les voix ne figurent pas dans ces sauvegardes. Une petite mémoire locale espace les énigmes et les scènes déjà vues.
+
+SKIER
+
+Dès que tu chausses, on te voit de l’extérieur, la caméra au-dessus de toi. La souris la fait tourner.
+Quatre paires sont plantées dans la neige : au chalet, à la gare, au poste et à la tour. Maintiens E pour chausser.
+Regarde là où tu veux aller, les skis suivent. Z pousse sur les bâtons, Maj pousse plus fort, S freine, Espace saute, C se penche pour aller plus vite. Q et D aident à tourner.
+Un arbre pris de face t’assomme : tu perds tes skis, il faut te relever et les ramasser dans la neige. V déchausse sans tomber. En descente tu vas plus vite que la bête. En montée, non.
+
+LA BÊTE
+
+Elle ne se bat jamais deux fois de la même façon. Mets-la en joue au fusil : elle peut sauter de côté, reculer ou passer derrière un arbre. Attends qu'elle retombe pour tirer. Quand elle se ramasse avant de bondir, fais un pas de côté. Dans la neige profonde, ne marche pas seul devant.
+Les loups qu'on tient en joue changent de place et laissent un autre attaquer. Un sanglier teigneux recharge parfois une seconde fois.
+
+QUAND ELLE T'ATTRAPE
+
+La neige peut céder sous l'un de vous. Il s'enfonce d'un coup, et quelque chose tire. Reste à côté de lui et maintiens E pour le tenir. Celui qui est pris appuie vite et plusieurs fois sur E. Trop lent, il part dessous.
+Un bras arraché saigne : quelqu'un doit poser un garrot (E). Le bras se ramasse, et se recoud au chalet.
+Celui qui disparaît se réveille sous terre. Les signes à l'ocre mènent à la sortie. En haut, les autres creusent. Parlez-vous au talkie.
+Debout, elle ne s'arrête plus devant toi : elle te traverse, fait le tour et revient d'ailleurs. Garde-la dans ta lampe.
+
+LA MONTAGNE
+
+Des congères font tremplin dans les pentes. Prends de la vitesse, appuie sur Espace juste avant la lèvre, et garde les skis dans l'axe à la réception. La neige profonde amortit.
+Un skieur trop rapide ou un coup de fusil peut faire partir la pente entière. Si tu entends un « woumf », file sur le côté.
+
+ENTRE AMIS
+
+T lance une boule de neige. Oui, sur la bête aussi. C'est une mauvaise idée.
+
+CONFORT ET FLUIDITÉ
+
+Échap donne accès à « Balancement » : à zéro, la caméra ne bouge plus du tout en marchant. « Filtre caméra » règle la caméra de poitrine : objectif bombé, exposition en retard, givre quand tu as froid, neige sur la vitre, image qui décroche aux coups et quand la bête est près. À zéro, tout est coupé. « Grain » se règle à part.
+« Qualité : Auto » adapte la finesse à ta carte graphique.
+
+PARLER
+Le micro est coupé au départ. Dans le salon ou le menu Échap, choisis « touche X »
+ou « ouvert ». La barre blanche bouge quand le jeu t’entend. Mets un casque,
+sinon ton micro reprend le son du jeu.
+Maintiens X pour parler. Plus tu es loin, moins on t’entend, et les murs étouffent.
+Accroupi, tu chuchotes. Les animaux et la bête entendent aussi.
+Maintiens W pour le talkie : tout le monde t’entend, un seul parle à la fois.
+Il ne capte pas dans la mine. S’il grésille, la bête est près de l’un de vous.
+
+« La bête imite ma voix » est sur non au départ. Si tu dis oui, le Wendigo peut
+reprendre une de tes phrases, au mauvais endroit ou dans le talkie, trois leurres au
+maximum par partie. Tu peux changer d’avis à tout moment.
+Les voix passent seulement entre vos PC, sur le Wi-Fi. Rien n’est écrit sur le disque.
+Les phrases gardées en mémoire sont effacées à la fin de la partie.
+
+PÊCHER ET MANGER
+Depuis les tentes du camp, descends vers le ruisseau à l’est. Cherche les
+truites dans le courant calme. Un deuxième banc se trouve en contrebas
+du col. Le petit lac percé dans la glace est au sud-est de la scierie.
+Depuis la rive, regarde le banc ou le trou et maintiens E pour lancer.
+Relâche E. Quand le bouchon s’agite et que tu entends le claquement,
+clique à gauche ou appuie de nouveau sur E pour ferrer. Tu as deux secondes.
+Si tu ferres trop tôt ou si tu t’éloignes, la ligne revient à vide.
+Maintiens E pour vider la truite, puis près du feu pour la cuire. H pour manger.
+
+LIRE LES SIGNES
+Les flocons dérivent dans le sens des odeurs. Pour rester discret, approche
+avec le vent de face. Les biches suivent une meneuse. Face aux loups, garde
+la meute en vue et rapproche-toi d’un feu. Sans pièce ni rondins en main,
+G dépose une ration de viande crue. Les charognards peuvent la repérer,
+puis le Wendigo si des restes subsistent.
+Près du sentier entre le chalet et la tour, repère la vapeur au-dessus du
+marais. Reste en mouvement ou approche d’un feu pour éloigner les moustiques.
+Dans la galerie, le bruit et la lumière peuvent réveiller les chauves-souris.
+
+APRÈS LE COUCHER DU SOLEIL
+Éclaire les silhouettes pour interrompre leur marche. Surveille la porte du
+chalet ou du col au retour. Pour effacer une marque, approche-toi et maintiens E.
+Le guetteur prévient les autres. Le pisteur peut suivre tes empreintes
+et éteindre sa lampe en approchant. Le porteur peut perdre ses provisions.
+Si la bête se redresse et annonce sa charge, décale-toi. Elle mémorise
+les passages fréquentés et peut attendre que le feu baisse.
+Éteins ta lampe avant de te cacher au poste, dans l’arrière-boutique
+ou dans les toilettes. Le hangar et la galerie restent accessibles à la bête.
+
+CONSTRUIRE
+Approche d’un jeune sapin et maintiens E pour l’abattre. Attends la chute,
+puis maintiens à nouveau E pour porter les trois rondins.
+Choisis un sol dégagé, en dehors des chemins et des bâtiments.
+L’aperçu passe du rouge au vert lorsque tu peux construire.
+V alterne entre un abri (deux rondins) et un feu (un rondin).
+Maintiens E pour construire. G permet de déposer le bois.
+Sous l’abri, tu conserves ta chaleur. Au feu, tu te réchauffes et tu peux cuire la viande.
+Les constructions durent le temps de la partie.
+
+CRÉDITS
+La liste des modèles, animations et licences figure dans CREDITS.md.
+Moteur Godot 4.8 (licence MIT). Relief et forêt : IGN, LiDAR HD (Licence Ouverte 2.0).
+Modèles et textures : Poly Haven (CC0). Animaux de Grab3D et créations du projet (CC0). Neige : Snow Deformation, code MIT.
+Mouvements : The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+Sons : environ trois cents enregistrements réels. Auteurs, licences et liens dans CREDITS.md.
+
+Les sources des ajouts figurent dans CREDITS.md. Les notices de Godot et de la neige sont jointes.
+Neige, pierres, mains et cent quarante autres sons : voir CREDITS.md.
+
+SOUS LA VALLÉE
+Trois failles mènent au même réseau : la faille gelée, le trou aux racines, la vieille galerie.
+Approche-toi de l’ouverture et maintiens E. On peut ressortir ailleurs.
+Un passage est si bas qu’il faut s’accroupir. Sous terre, la bête ne voit
+que la lumière et entend tout : éteins ta lampe, ne cours pas, attends qu’elle passe.
+
+AU-DESSUS DU CHALET
+La première nuit, écoute le plafond. Le lendemain, l’échelle près de la bibliothèque mène quelque part : maintiens E pour monter.
+Le livre se lit avec E et se referme quand tu bouges. S’il ne reste qu’un joueur, le soir, il y a encore une place à table.

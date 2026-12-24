@@ -1,0 +1,21 @@
+nuit,tactique,secteur_x,secteur_z,lieux,refuges,solitaires,tirs,feux,secondes_visibles,contacts_vue,etats
+1,arbre,-117,67,0,0,0,0,0,330.8,10,grimpe guette avertit charge frappe fuit absent tourne rode cherche
+2,affut,-110,76,10,0,1,0,1,208.8,8,embuscade guette avertit cherche fuit absent charge frappe
+3,file,-110,74,14,0,1,6,1,260.6,0,rode fuit absent cherche
+4,harde,-110,74,14,0,1,6,1,384.4,0,imite rode fuit absent
+5,file,-110,74,14,0,1,6,1,371.2,23,rode guette avertit charge frappe fuit absent cherche
+6,leurre,-117,53,23,0,1,6,1,310.6,18,rode guette cherche avertit charge frappe fuit absent
+7,absence,-124,52,28,0,1,6,1,0.0,0,absent
+8,arbre,-124,52,25,0,1,6,1,370.8,9,grimpe rode cherche guette avertit charge frappe tourne fuit absent
+9,file,-126,69,26,0,1,6,2,288.4,2,rode cherche fuit absent guette avertit charge frappe
+10,affut,-126,69,26,0,1,6,2,393.8,11,embuscade rode cherche guette avertit fuit absent charge frappe tourne
+11,arbre,-107,67,28,0,1,6,3,352.4,0,grimpe rode cherche fuit absent
+12,rabat,-107,67,28,0,1,6,3,317.2,0,rabat rode fuit absent
+13,leurre,-107,67,28,0,1,7,3,315.4,12,rode guette avertit charge frappe cherche fuit absent
+14,affut,-124,52,28,0,1,7,3,370.0,21,embuscade guette avertit charge frappe cherche fuit absent
+15,file,-124,55,26,0,1,7,3,257.0,0,rode cherche fuit absent
+16,leurre,-124,60,25,0,1,7,3,305.0,15,rode guette cherche tourne avertit charge frappe fuit absent
+17,arbre,-126,69,28,0,1,7,6,354.8,12,grimpe rode fuit absent guette avertit charge frappe cherche
+18,affut,-126,69,28,0,1,12,6,416.6,13,embuscade rode cherche fuit absent guette avertit charge frappe
+19,rabat,-107,68,29,0,1,12,6,302.2,0,rabat rode fuit absent
+20,absence,-107,68,29,0,1,12,6,0.0,0,absent

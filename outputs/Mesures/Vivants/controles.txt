@@ -1,0 +1,330 @@
+Essais du 23 décembre 2026. Relevés par scénario, sans rendu sauf vie, chasse et vols.
+Les essais bâtiments et ronde sont exécutés séparément. Nuit inclut la mort du joueur laissé sans soins.
+
+--- trajet
+sentier de 158 points : arrivé au point 150, blocages 0
+sentier de 163 points : arrivé au point 155, blocages 0
+sentier de 151 points : arrivé au point 143, blocages 0
+sentier de 71 points : arrivé au point 63, blocages 0
+sentier de 91 points : arrivé au point 83, blocages 0
+sentier de 128 points : arrivé au point 120, blocages 0
+
+--- partie
+fini true en jeu false
+
+--- gibier
+OK  feu de camp allumé
+OK  dépeçage, cuisson et repas
+OK  dégâts du fusil
+
+--- nuit
+fin de la nuit : fini true mort true vie 0 heure 9.3
+
+--- batiments
+BILAN BATIMENTS 0 erreurs
+
+--- ronde
+RONDE OK tour carte
+RONDE OK tour jumelles
+RONDE OK tour radio
+RONDE OK tour poele
+RONDE OK poste cles
+RONDE OK poste tiroir
+RONDE OK poste generateur
+RONDE OK poste cachette
+RONDE OK station ration
+RONDE OK relais relais
+RONDE OK chapelle registre
+RONDE OK galerie fleches
+RONDE OK cabane munitions
+RONDE OK hangar buches
+OK  quatorze actions de garde et de ravitaillement par E
+
+--- secte
+SECTE OK six adultes, deux feux et trois billets
+SECTE OK activités sans feu rituel en journée
+SECTE OK itinéraire de 136.7 m
+SECTE OK 949 points du sentier vérifiés, obstacles=0 []
+SECTE OK veillée à la tombée du jour
+SECTE OK chant ponctuel mono de 13.14 s
+SECTE OK départ en file
+SECTE OK immobilité sous le faisceau
+SECTE OK reprise après extinction
+SECTE OK arrivée du marqueur au bas du perron
+SECTE OK aucun déplacement sous les yeux du joueur
+SECTE OK marque et offrande déplacée hors de vue
+SECTE OK effacement refusé à distance
+SECTE OK le Wendigo vise le refuge marqué
+SECTE OK action d’effacement accessible au seuil
+SECTE OK l’effacement détourne le Wendigo
+SECTE OK le billet de la clairière est atteignable
+SECTE OK lecture par le joueur concerné
+SECTE OK retour à la clairière sans recréer la marque
+SECTE OK matin silencieux, aucun dégât
+SECTE OK objets réinitialisés à la partie suivante
+SECTE BILAN 21/21 contrôles, erreurs=0
+
+--- instinct
+Pente maximale au départ 24.6 deg
+OK  emplacements de repos praticables pour les 27 animaux
+OK  la harde relève la tête
+OK  fuite de groupe à partir d'une biche
+OK  le loup suit le sang malgré une piste plus proche
+OK  meute sur la même voie
+OK  le lièvre détale devant le renard
+OK  mulotage
+OK  fouissage animé
+OK  la neige est retournée
+OK  prédateur et gibier fuient le Wendigo
+
+--- liaisons
+OK  14 sur 14 extrémités parcourues
+--- acces
+--- parois
+Approches cerf et Wendigo : 320, pas déviés ou arrêtés 5474, pénétrations 0
+
+--- survie
+OK  sapin accessible
+OK  chute et création d’une pile
+OK  interaction bois
+OK  transport des trois rondins
+OK  dépôt
+OK  interaction bois
+OK  emplacement d’abri valide
+OK  interaction batir
+OK  abri construit, un rondin restant
+OK  entrée à pied et protection du froid
+OK  sortie à pied
+OK  interaction bois
+OK  emplacement de feu valide
+OK  interaction batir
+OK  foyer allumé et chaleur reçue
+OK  nouvelle partie, forêt et foyers restaurés
+
+--- approche
+Poursuites 10/10 ; passages interdits 0
+OK  déplacements du Wendigo
+
+--- chutes
+Pente du talus = 51.0 deg
+
+--- vie
+OK  10 points tirés avant observation
+VIE 10.5h 01 x=137.99 z=104.57 cap=133.4 duree=30.00 vus=7 gibier=3 sons=3 sans_evenement_max=5.25
+VIE 10.5h 02 x=42.87 z=165.23 cap=155.7 duree=30.04 vus=0 gibier=0 sons=2 sans_evenement_max=17.21
+VIE 10.5h 03 x=-170.79 z=80.92 cap=-1.1 duree=30.00 vus=4 gibier=0 sons=3 sans_evenement_max=8.04
+VIE 10.5h 04 x=-103.18 z=102.53 cap=76.2 duree=30.00 vus=14 gibier=0 sons=2 sans_evenement_max=5.50
+VIE 10.5h 05 x=-145.68 z=130.47 cap=41.2 duree=30.04 vus=10 gibier=1 sons=2 sans_evenement_max=5.00
+VIE 10.5h 06 x=-95.53 z=57.23 cap=64.6 duree=30.04 vus=3 gibier=0 sons=2 sans_evenement_max=12.75
+VIE 10.5h 07 x=70.81 z=7.55 cap=-124.0 duree=30.04 vus=12 gibier=0 sons=2 sans_evenement_max=6.87
+VIE 10.5h 08 x=-84.16 z=144.07 cap=171.9 duree=30.04 vus=9 gibier=0 sons=3 sans_evenement_max=5.25
+VIE 10.5h 09 x=-47.62 z=143.67 cap=-110.1 duree=30.00 vus=8 gibier=0 sons=2 sans_evenement_max=9.25
+VIE 10.5h 10 x=-61.48 z=87.79 cap=159.6 duree=30.00 vus=2 gibier=0 sons=3 sans_evenement_max=15.92
+VIE 22.0h 01 x=137.99 z=104.57 cap=133.4 duree=30.00 vus=2 gibier=3 sons=2 sans_evenement_max=10.04
+VIE 22.0h 02 x=42.87 z=165.23 cap=155.7 duree=30.00 vus=0 gibier=0 sons=2 sans_evenement_max=14.54
+VIE 22.0h 03 x=-170.79 z=80.92 cap=-1.1 duree=30.00 vus=2 gibier=0 sons=2 sans_evenement_max=11.79
+VIE 22.0h 04 x=-103.18 z=102.53 cap=76.2 duree=30.00 vus=3 gibier=0 sons=2 sans_evenement_max=8.75
+VIE 22.0h 05 x=-145.68 z=130.47 cap=41.2 duree=30.00 vus=3 gibier=0 sons=2 sans_evenement_max=13.13
+VIE 22.0h 06 x=-95.53 z=57.23 cap=64.6 duree=30.00 vus=1 gibier=0 sons=2 sans_evenement_max=11.58
+VIE 22.0h 07 x=70.81 z=7.55 cap=-124.0 duree=30.00 vus=3 gibier=1 sons=2 sans_evenement_max=8.33
+VIE 22.0h 08 x=-84.16 z=144.07 cap=171.9 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=14.25
+VIE 22.0h 09 x=-47.62 z=143.67 cap=-110.1 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=10.71
+VIE 22.0h 10 x=-61.48 z=87.79 cap=159.6 duree=30.04 vus=2 gibier=0 sons=2 sans_evenement_max=12.54
+VIE BILAN 20/20, mouvements=89 gibier=8 sons=44 pire intervalle=17.21s / mur=143.152
+VIE espèces, transitions comprises : { "pic": { &"vus": 7, &"entendus": 4 }, "mesange": { &"vus": 17, &"entendus": 12 }, "corneille": { &"vus": 17, &"entendus": 8 }, "ecureuil": { &"vus": 28, &"entendus": 0 }, "rapace": { &"vus": 2, &"entendus": 0 }, "chouette": { &"vus": 23, &"entendus": 20 } }
+OK  20 fenêtres de 30 secondes animées sans prédateur surnaturel
+OK  Wendigo à proximité, interruption des voix et aucun nouvel appel pendant 21 s
+OK  retour des oiseaux après la fuite du Wendigo
+
+--- ia_betes
+JOURNEE cerf choix=["nourriture", "surveillance", "repos", "eau", "groupe", "abri"] amplitude=(0.712264, 0.639367, 0.914437) metres=1139.5 abri=218
+OK  cerf · cycle complet, départ vers l'eau, repos et abri
+OK  cerf · vent, angle de vue, éclairage, mouvement
+OK  cerf · évitement local pendant plusieurs heures puis oubli
+JOURNEE lievre choix=["nourriture", "repos", "eau", "exploration", "abri", "territoire"] amplitude=(1.0, 0.818519, 1.0) metres=682.8 abri=219
+OK  lievre · cycle complet, départ vers l'eau, repos et abri
+OK  lievre · vent, angle de vue, éclairage, mouvement
+OK  lievre · évitement local pendant plusieurs heures puis oubli
+JOURNEE renard choix=["nourriture", "repos", "eau", "abri"] amplitude=(0.486942, 0.639552, 0.868121) metres=1202.6 abri=220
+OK  renard · cycle complet, départ vers l'eau, repos et abri
+OK  renard · vent, angle de vue, éclairage, mouvement
+OK  renard · évitement local pendant plusieurs heures puis oubli
+JOURNEE sanglier choix=["nourriture", "repos", "eau", "exploration", "abri", "territoire"] amplitude=(1.0, 0.834027, 1.0) metres=830.0 abri=220
+OK  sanglier · cycle complet, départ vers l'eau, repos et abri
+OK  sanglier · vent, angle de vue, éclairage, mouvement
+OK  sanglier · évitement local pendant plusieurs heures puis oubli
+JOURNEE loup choix=["nourriture", "eau", "repos", "territoire", "abri", "eviter"] amplitude=(0.429468, 0.639488, 0.986482) metres=1111.1 abri=218
+OK  loup · cycle complet, départ vers l'eau, repos et abri
+OK  loup · vent, angle de vue, éclairage, mouvement
+OK  loup · évitement local pendant plusieurs heures puis oubli
+COUT PENSER 26400 appels, moyenne 146.13 microsecondes par animal actif, hors déplacement et rendu
+OK  ordre d'accès au repas à 0 s
+OK  ordre d'accès au repas à 10 s
+OK  ordre d'accès au repas à 25 s
+OK  ordre d'accès au repas à 50 s
+OK  corneilles, renard, loups, puis Wendigo
+OK  le renard mange à portée de la viande
+OK  le renard repart avec un morceau
+OK  le loup est à portée de la viande
+OK  consommation effective et disparition de l'appât
+OK  un loup affamé chasse le cerf aperçu
+OK  morsure, sang et fuite du cerf blessé
+OK  le blessé cherche un lieu à l'écart de la harde
+OK  le cerf blessé se couche à destination
+OK  le loup détecte un joueur et le contourne
+OK  un regard soutenu fait reculer le loup
+OK  sanglier surpris de très près
+OK  charge brève puis fuite
+
+--- ia_secte
+OK  guetteur voit devant lui
+OK  guetteur entend derrière lui sans voir
+OK  guetteur reçoit l’alerte
+OK  guetteur reprend une tâche
+OK  porteur voit devant lui
+OK  porteur entend derrière lui sans voir
+OK  porteur reçoit l’alerte
+OK  porteur reprend une tâche
+OK  marqueur voit devant lui
+OK  marqueur entend derrière lui sans voir
+OK  marqueur reçoit l’alerte
+OK  marqueur reprend une tâche
+OK  pisteur voit devant lui
+OK  pisteur entend derrière lui sans voir
+OK  pisteur reçoit l’alerte
+OK  pisteur reprend une tâche
+OK  meneuse voit devant lui
+OK  meneuse entend derrière lui sans voir
+OK  meneuse reçoit l’alerte
+OK  meneuse reprend une tâche
+OK  doute voit devant lui
+OK  doute entend derrière lui sans voir
+OK  doute reçoit l’alerte
+OK  doute reprend une tâche
+OK  guetteur en retrait
+OK  charge lâchée
+OK  ballot du porteur conservé au sol
+OK  meneuse au camp
+OK  avertissement unique avec tirage favorable
+OK  aide non répétée
+OK  le pisteur éteint sa lampe
+OK  un bruit suffit à interrompre la marque
+OK  la meneuse fuit la bête
+OK  aucun vol en rencontre pacifique
+OK  le pisteur prend une seule ration sous la contrainte
+OK  pas de harcèlement après un vol
+OK  le feu de fortune est étouffé après une menace
+OK  porte retenue brièvement pour couvrir la fuite
+OK  le verrou est libéré automatiquement
+IA_SECTE fin des contrôles
+
+--- ia_wendigo
+IA_WENDIGO OK couloir de test ouvert sur le relief
+IA_WENDIGO OK joueur silencieux derrière, hors cône et sous le vent
+IA_WENDIGO OK vent inversé, estimation olfactive imprécise
+IA_WENDIGO OK vue directe et reconnaissance du joueur isolé
+IA_WENDIGO OK la cible cachée bouge, le dernier point perçu reste immobile
+IA_WENDIGO OK piste perdue et cible oubliée
+IA_WENDIGO OK une empreinte mène au pied imprimé et pas au joueur
+IA_WENDIGO OK une trace déjà lue ne remonte pas le temps
+IA_WENDIGO OK le fusil s'entend sans révéler le tireur
+IA_WENDIGO OK deux approches repoussées par les flammes
+IA_WENDIGO OK attente au-delà du délai tant que le foyer brûle
+IA_WENDIGO OK réévaluation après extinction du feu
+IA_WENDIGO OK signal de charge donné à l'avance
+IA_WENDIGO OK frappe armée après avertissement
+IA_WENDIGO OK esquive latérale ou passage derrière la bête pendant l'armé
+IA_WENDIGO OK une seule atteinte au contact face à la frappe
+IA_WENDIGO OK ni apparition ni disparition près du joueur
+IA_WENDIGO OK deux cachettes distantes et le même indice donnent la même poursuite
+IA_WENDIGO OK le mur du chalet coupe la vue
+IA_WENDIGO OK un refuge reconnu est mémorisé et protège son occupant
+IA_WENDIGO OK montée sur un vrai tronc et trois griffures
+IA_WENDIGO OK retour au sol avant la fuite
+IA_WENDIGO Répartition { "arbre": 4, "affut": 4, "file": 4, "harde": 1, "leurre": 3, "absence": 2, "rabat": 2 }, secteurs 10, passages en cachette 120, pas perchés 3146
+IA_WENDIGO OK vingt décisions, aucune répétition immédiate
+IA_WENDIGO OK tactiques variées et nuit sans apparition
+IA_WENDIGO OK aucune information visuelle soutenue sur un joueur caché
+IA_WENDIGO OK aucun saut de position de plus de 4 m entre deux pas visibles de 200 ms
+IA_WENDIGO Coût décision, capteurs et guidage seuls, 84.16 µs en moyenne sur 52980 pas, rendu et IK exclus
+IA_WENDIGO BILAN 26/26 contrôles, erreurs=0
+OK  ia_wendigo
+
+--- peche
+OK  deux biefs et le trou du lac
+OK  pas de lancer à distance
+OK  départ sans saut de position du banc 0
+OK  ombre et fuite du banc 0
+OK  poste de pêche accessible 0
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 1
+OK  ombre et fuite du banc 1
+OK  poste de pêche accessible 1
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  départ sans saut de position du banc 2
+OK  ombre et fuite du banc 2
+OK  poste de pêche accessible 2
+OK  ferrage trop tôt
+OK  touche, bouchon et action
+OK  une seule prise retirée du banc
+OK  truite remontée au-dessus de l’eau
+OK  matériel rangé après la prise
+OK  pas de double vidage ni de cuisson sans feu
+OK  cuisson des trois filets
+OK  le poisson cuit nourrit
+OK  touche ratée hors délai
+OK  la marche libère les mains
+PECHE OK
+--- insectes
+OK  piqûre légère au bord de la source
+OK  un seul passage sonore sans boucle
+OK  essaim rendu
+OK  mouvement protecteur
+OK  fumée protectrice
+OK  colonne diurne inoffensive loin du marais
+OK  extinction nocturne loin de la source
+INSECTES OK
+
+cerf 24 chutes, 13/11 flancs, pentes 0.0–36.9°, écart bassin max 10.1°, appuis min/max -1.6/-0.3 cm, bois min 2.7 cm, calcul max 1.87 ms, 0 écarts.
+sanglier 24 chutes, 12/12 flancs, pentes 0.0–35.9°, écart bassin max 5.4°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 0.99 ms, 0 écarts.
+loup 24 chutes, 12/12 flancs, pentes 0.0–36.9°, écart bassin max 11.1°, appuis min/max -1.0/-0.2 cm, bois min —, calcul max 1.11 ms, 0 écarts.
+renard 24 chutes, 12/12 flancs, pentes 0.0–35.5°, écart bassin max 6.0°, appuis min/max -2.8/1.1 cm, bois min —, calcul max 0.90 ms, 0 écarts.
+lievre 24 chutes, 12/12 flancs, pentes 1.1–36.6°, écart bassin max 5.1°, appuis min/max -0.8/1.8 cm, bois min —, calcul max 1.26 ms, 0 écarts.
+biche 24 chutes, 13/11 flancs, pentes 0.3–37.0°, écart bassin max 6.3°, appuis min/max -1.1/-0.2 cm, bois min —, calcul max 1.42 ms, 0 écarts.
+BILAN 144 morts, 0 hors tolérances.
+
+DEBOUT cerf min=-3.5 cm max=-0.6 cm >4cm=0 / 128
+DEBOUT sanglier min=-2.8 cm max=-0.8 cm >4cm=0 / 128
+DEBOUT loup min=-3.7 cm max=1.5 cm >4cm=0 / 128
+DEBOUT renard min=-3.6 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT lievre min=-2.5 cm max=-0.1 cm >4cm=0 / 128
+DEBOUT biche min=-1.8 cm max=0.9 cm >4cm=0 / 128
+BILAN 192 poses, 768 appuis, 0 hors tolérances.
+
+LIÈVRE 120 poses, 120 avec appui, plus longue suspension 0 images à 60 Hz. Hauteur du point bas en cm -5.3 à -0.6
+
+HABIT 0 triangles corps, cagoule et cape [81693, 28409, 6899]
+HABIT 1 triangles corps, cagoule et cape [74323, 27953, 6931]
+HABIT 2 triangles corps, cagoule et cape [76167, 29363, 7109]
+HABIT 3 triangles corps, cagoule et cape [75773, 29987, 7109]
+HABIT 4 triangles corps, cagoule et cape [64703, 29987, 7109]
+HABIT 5 triangles corps, cagoule et cape [60637, 27689, 6931]
+HABITS 10266 contrôles ; erreurs=0
+
+VOLS OK : 4 individus, 1360 poses, 2 paramètres de matériau.
+
+APPARITION cerf images=31 max_ms=31.428 photo_incluse
+APPARITION sanglier images=29 max_ms=32.403 photo_incluse
+APPARITION loup images=30 max_ms=33.150 photo_incluse
+APPARITION renard images=30 max_ms=32.060 photo_incluse
+APPARITION lievre images=30 max_ms=33.604 photo_incluse

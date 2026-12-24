@@ -1,0 +1,123 @@
+=== survie_longue ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- survie_longue
+OK  terrain enneigé et dégagé
+OK  lit du chalet présent
+OK  sapin exploitable dans la vallée
+OK  coupe enregistrée dès la chute
+OK  reprise en cours de chute, une seule pile
+OK  trois rondins fendus, douze morceaux
+OK  blessure observée, démarche ralentie
+OK  attelle et reprise de la marche
+OK  raquettes utiles dans la neige
+OK  torche allumée et tenue
+OK  collet posé sur la neige
+OK  prise réelle, un seul prélèvement
+OK  porte clouée, ouverture impossible
+OK  serrure forcée
+OK  réparation consomme la planche
+OK  pile vide, lampe coupée
+OK  remplacement de la pile
+OK  séchoir du refuge présent
+OK  mise à sécher · poisson
+OK  attendre le séchage · poisson
+OK  portion récupérée · poisson
+OK  mise à sécher · viande
+OK  attendre le séchage · viande
+OK  portion récupérée · viande
+OK  visée à hauteur d’yeux · meules/lit/01
+OK  visée à hauteur d’yeux · meules/siege/02
+OK  assise
+OK  retour debout
+OK  visée à hauteur d’yeux · meules/table/05
+OK  conserve posée sur le plateau
+OK  conserve reprise
+OK  visée à hauteur d’yeux · meules/ration/11
+OK  aucun double ramassage du fruit
+OK  pomme mangée
+OK  visée à hauteur d’yeux · meules/lampe/13
+OK  extinction de la lumière · meules/lampe/13
+OK  rallumage · meules/lampe/13
+OK  visée à hauteur d’yeux · meules/lit/16
+OK  visée à hauteur d’yeux · meules/lampe/34
+OK  extinction de la lumière · meules/lampe/34
+OK  rallumage · meules/lampe/34
+OK  les cinq usages du chalet sont distincts
+OK  réserves cuites pour le séjour
+OK  braises couvertes
+OK  pas de rallumage à distance
+OK  foyer rallumé au bois
+OK  lit du chalet sélectionnable avec E
+OK  réveil vivant, matin 2
+OK  récupération avec besoins persistants
+SÉJOUR 1  coucher 20.55  vie 100  faim 36  soif 76  bois 5
+OK  lit du chalet sélectionnable avec E
+OK  réveil vivant, matin 3
+OK  récupération avec besoins persistants
+SÉJOUR 2  coucher 20.53  vie 100  faim 44  soif 58  bois 4
+OK  fonte de neige, trois gorgées
+OK  lit du chalet sélectionnable avec E
+OK  réveil vivant, matin 4
+OK  récupération avec besoins persistants
+SÉJOUR 3  coucher 20.53  vie 100  faim 53  soif 39  bois 2
+OK  rafales, vêtements mouillés, fatigue et soif observés
+OK  panne de groupe après deux jours
+OK  état restauré, serrure, arbre, feu et inventaire
+OK  écriture du fichier de contrôle
+OK  trois jours et dégâts relus sur disque
+SURVIE_LONGUE OK  3 journées accélérées, 3 nuits, rafales 1.0  humidité max 36
+
+=== reprise ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+--- reprise
+OK  Sauvegarde solo
+OK  L'emplacement solo existe
+OK  Données sans nom de joueur
+OK  Aucun flux audio
+OK  Retour à l’accueil
+OK  Retour au poste
+OK  Jour et heure
+OK  Santé et cartouches
+OK  Courroie portée et boîte déjà fouillée
+OK  Porte et carte
+OK  Feu éteint et ressources
+OK  Même histoire, choix, indices et itinéraire
+OK  Copie de secours lisible
+OK  Dossier de chasse encore disponible
+REPRISE SOLO OK
+
+=== matins ===
+
+Touffes sèches : 12149
+Blocs : 366, petits : 453, parois : 73
+Forêt : 7442 arbres, 132 chablis
+WARNING: SnowDeformation: no RenderingDevice (Compatibility renderer or headless), so snow deformation is off and the snow renders flat.
+   at: push_warning (core/variant/variant_utility.cpp:1034)
+   GDScript backtrace (most recent call first):
+OK  Départ avec deux emplacements vides
+OK  Les commandes sont accessibles au titre
+OK  Menu des commandes à 900 px, bas à 687.0 px
+OK  Départ en solo depuis les boutons
+OK  Une consigne et une cible dès le premier quart
+OK  Mémoire de la première garde inscrite sur ce profil
+OK  Dormir au refuge change de jour et de tâche
+OK  Sauvegarde automatique du matin, emplacement réseau intact
+OK  Le matin et la nouvelle tâche sont sur disque
+OK  Continuer depuis le menu
+OK  Même matin, même vérité
+OK  Nouvelle partie accessible après une reprise
+OK  Mémoire relue, autre vérité et autre ronde
+OK  Le simple lancement laisse la sauvegarde précédente intacte
+MATINS erreurs=0

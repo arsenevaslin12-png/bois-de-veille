@@ -1,0 +1,75 @@
+BOIS DE VEILLE   /   LA GARDE DE LA VALLÉE
+Mission 5 • Simulation • 23 décembre 2026
+
+POUR COMMENCER
+
+Tu prends la garde au chalet des Meules. Ton travail du jour s'affiche en haut à gauche. Suis le repère, approche-toi et maintiens E sur l'objet. Tab fait défiler les gestes possibles à portée. Le soir, garde du bois, de l'eau et un toit à proximité.
+
+Avec N, tu peux changer de cap en route. Ta ronde et l'enquête restent ouvertes. Les lieux du fusible, de la courroie, des billets et de la malle changent selon la partie. Le premier billet ne dit pas toujours la vérité.
+
+Tu peux réparer le téléphérique, descendre par la mine, partir en motoneige ou guider les secours avec la radio et deux feux. Tu peux aussi aider les porteurs, les dénoncer, apaiser la bête, la chasser puis consigner sa mort au poste, ou tenir quatre nuits et franchir le col.
+
+COMMANDES SUR CLAVIER AZERTY
+
+ZQSD marcher • Maj courir • C s'accroupir • Espace sauter • Souris regarder
+E maintenir pour agir • Tab choisir une autre action proche • N changer d'objectif
+I maintenir pour consulter ton état et tes réserves • H manger • Y boire
+1 lampe ou torche • F allumer ou remplacer les piles épuisées
+2 arc • 3 fusil si trouvé • Clic gauche tirer ou ferrer • Clic droit viser • R recharger
+J jumelles • M maintenir pour lire la carte après l'avoir trouvée à la tour
+T siffler • X parler à proximité • W talkie, en maintenant la touche si le micro est activé
+G déposer un chargement ou laisser un appât • V choisir un feu ou un abri avec les rondins
+Échap ouvrir le menu, régler la qualité ou sauvegarder. En réseau, le monde continue.
+
+VIVRE AU REFUGE
+
+Quand la gourde est vide, utilise Y dehors dans la neige puis E près du feu pour la faire fondre. Fais cuire la viande et le poisson ou suspends les portions au séchoir du chalet. Devant une veste ou près du feu, E permet aussi de sécher tes habits mouillés.
+
+Avec un rondin en main, K donne du petit bois. Les mains libres, U choisit une recette et K la fabrique. Essaie la planche, l'attelle, les raquettes, la torche, le collet ou la ficelle. Le collet se pose sur un replat dehors.
+
+Près du feu, L remet du bois et Maj + L couvre les braises. Face à une porte, L barricade, décloue ou répare. Maj + L force la serrure. Fouille les caisses et les valises pour trouver de la corde et des piles.
+
+Maintiens E près d'un lit ou dans un abri pour dormir. De jour, tu peux te reposer jusqu'à deux heures. La nuit, tu te réveilles à 7 h 15. Si la bête est tout près, il faut d'abord la semer.
+
+REPRENDRE UNE GARDE
+
+La nouvelle journée déclenche une sauvegarde. Tu peux aussi choisir Échap puis Sauvegarder. Au titre, choisis Continuer seul. Une nouvelle sauvegarde remplace celle du même mode et garde une copie de secours.
+
+À deux, trois ou quatre sur le même réseau, utilisez la même version. L'hôte choisit Créer une partie et les autres Rejoindre. Pour reprendre, reconnectez-vous dans le même ordre pour retrouver vos sacs. L'hôte choisit Reprendre la garde. Pour passer la nuit, les survivants doivent tous demander à dormir dans les 45 secondes et rester à leur couchage.
+
+Le PC de l'hôte conserve le monde, les choix et les places des joueurs. Les noms et les voix ne figurent pas dans ces sauvegardes. Une petite mémoire locale espace les énigmes et les scènes déjà vues.
+
+Dans le dossier exporté, ouvre « Bois de Veille.exe » et garde le fichier .pck à côté.
+
+CRÉDITS
+Moteur Godot 4.8 (licence MIT). Relief et forêt : IGN, LiDAR HD (Licence Ouverte 2.0).
+Modèles et textures : Poly Haven (CC0). Animaux : Grab3D (CC0). Neige : Snow Deformation, code MIT.
+Mouvements : The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+Sons :
+appel : Patrascu Lucian-Marius / National Park Service / Shan Burson / Linda Lötjönen / Lcporschen ; CC BY 4.0 , CC0 et domaine public ; Voir brame.wav, renard.wav, elan.wav, respiration.wav
+appel_bref : Patrascu Lucian-Marius / National Park Service / Shan Burson / Linda Lötjönen / Lcporschen ; CC BY 4.0 , CC0 et domaine public ; Voir brame.wav, renard.wav, elan.wav, respiration.wav
+arc_lacher : Joseph Sardin / BigSoundBank ; CC0 1.0 ; https://bigsoundbank.com/archery-s0549.html
+arc_tension : Deane Barnhardt, 34th Red Bull Infantry Division / DVIDS ; Domaine public ; https://www.dvidshub.net/video/67677/basra-bow-club
+bois : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/brindilles-cassees-2-s1300.html
+brame : Patrascu Lucian-Marius ; CC0 1.0 ; https://www.inaturalist.org/observations/331198435
+coeur : James Heilman, MD ; CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ ; https://commons.wikimedia.org/wiki/File:HROgg.ogg
+corneille : James Feehan ; CC0 1.0 ; https://www.inaturalist.org/observations/415619690
+feu : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/fireplace-4-s2856.html
+fusil : Olivia Lauer, U.S. Army V Corps / DVIDS ; Domaine public ; https://www.dvidshub.net/video/1033420/b-roll-us-army-soldiers-conduct-m320-and-m500-qualification-ranges-estonia
+hibou_hululement : Marius K. ; CC BY 4.0 ; https://www.inaturalist.org/observations/419469011
+impact_fleche : Joseph Sardin / BigSoundBank ; CC0 1.0 ; https://bigsoundbank.com/an-arrow-on-a-target-s0548.html
+loup : U.S. Fish and Wildlife Service ; Domaine public ; https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg
+ours : National Park Service et MSU Acoustic Atlas / Jennifer Jerrett ; Domaine public ; https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bears_Roar_-_001.mp3
+pas_neige_1 : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/steps-in-the-snow-3-s3363.html
+pas_neige_12 : Lukas Beck ; CC BY 4.0 ; https://commons.wikimedia.org/wiki/File:Walking_through_snow.mp3
+pas_neige_4 : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/steps-in-the-snow-3-s3363.html
+pas_neige_7 : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/steps-in-the-snow-3-s3363.html
+pas_neige_9 : Lukas Beck ; CC BY 4.0 ; https://commons.wikimedia.org/wiki/File:Walking_through_snow.mp3
+pas_plancher_1 : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/steps-on-a-wooden-floor-3-s1517.html
+pas_plancher_3 : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/steps-on-a-wooden-floor-3-s1517.html
+pompe : Olivia Lauer, U.S. Army V Corps / DVIDS ; Domaine public ; https://www.dvidshub.net/video/1033420/b-roll-us-army-soldiers-conduct-m320-and-m500-qualification-ranges-estonia
+porte : leonmire ; Domaine public ; https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg
+ruisseau : jackthemurray ; CC0 1.0 ; https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav
+vent_branches : Joseph Sardin / LaSonothèque ; CC0 1.0 ; https://bigsoundbank.com/wind-and-tree-squeaks-s1051.html
+wapiti : National Park Service et MSU Acoustic Atlas / Jennifer Jerrett ; Domaine public ; https://www.nps.gov/yell/learn/photosmultimedia/sounds-elk.htm
