@@ -23,11 +23,11 @@ func _ready() -> void:
 		var H := P.histoire
 		var L := Histoire.ETAPES
 		ok("histoire lancée", H.mene())
-		for k in range(1, 12):
+		for k in range(1, H.rang("paul") + 1):
 			ok("étape %s chez moi" % L[k][0], await att(func(): return H.n >= k, 25.))
-			if k == 5 or k == 6: P.ciel.heure = 18.
-			if k in [3, 4]: # l'hôte porte et pose le fusible
-				P._piece("fusible", 1, k == 4, Vector3.ZERO) if not P.en_ligne() else P.rpc_tous("_piece", ["fusible", 0 if k == 4 else 1, k == 4, Vector3.ZERO])
+			if L[k][0] in ["soir", "mange"]: P.ciel.heure = 18.
+			if L[k][0] in ["fusible", "pose1"]: # l'hôte porte et pose le fusible
+				P._piece("fusible", 1, L[k][0] == "pose1", Vector3.ZERO) if not P.en_ligne() else P.rpc_tous("_piece", ["fusible", 0 if L[k][0] == "pose1" else 1, L[k][0] == "pose1", Vector3.ZERO])
 		await get_tree().create_timer(6.).timeout
 	else:
 		P.mon_nom = "Lina"
@@ -40,11 +40,11 @@ func _ready() -> void:
 		var c := P.combles.g
 		await get_tree().create_timer(3.).timeout
 		P.moi.global_position = c.to_global(Vector3(1., .05, -3.))
-		for k in range(1, 12):
+		for k in range(1, H.rang("paul") + 1):
 			ok("étape %s chez moi" % L[k][0], await att(func(): return H.n >= k, 25.))
 			await get_tree().create_timer(1.5).timeout
 			match L[k][0]:
-				"radio1", "bois", "mange", "dors", "radio2": P.demander("histoire", [L[k][0]])
+				"radio1", "pesee1", "bois", "mange", "dors", "pesee2", "radio2": P.demander("histoire", [L[k][0]])
 				"pas":
 					await get_tree().create_timer(6.).timeout
 					P.moi.global_position = c.to_global(Combles.BAS)

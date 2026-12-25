@@ -66,14 +66,14 @@ func actualiser(dt: float) -> void:
 	_c = .5
 	var o := P.moi.global_position
 	var n := ""
-	if P.lieux.dedans(o) == "" and not Grottes.dans(o):
+	if P.lieux.dedans(o) == "" and not Grottes.dans(o) and P.histoire.scene not in ["van", "epilogue"]:
 		for z in zones: if Vector2(o.x - z[1], o.z - z[2]).length() < z[3] - 7.: n = z[0]
 	if n != "" and n != ici and not vues.has(n) and P.en_jeu:
 		vues[n] = true
 		t = 0.
 	if n != "": ici = n
 func dessiner(h: Control, police: Font, S: Vector2) -> void: # le nom du bois, une seule fois, en entrant
-	if t > 5. or ici == "": return
+	if t > 5. or ici == "" or P.histoire.scene in ["van", "epilogue"]: return
 	var a := smoothstep(0., .8, t) * (1. - smoothstep(3.8, 5., t))
 	h.draw_string_outline(police, Vector2(0, S.y * .24), ici, HORIZONTAL_ALIGNMENT_CENTER, S.x, 44, 6, Color(0, 0, 0, .4 * a))
 	h.draw_string(police, Vector2(0, S.y * .24), ici, HORIZONTAL_ALIGNMENT_CENTER, S.x, 44, Color(1, 1, 1, .92 * a))

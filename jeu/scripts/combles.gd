@@ -161,7 +161,7 @@ func vider() -> void:
 	tenir()
 func gens() -> Array:
 	var l := []
-	for j: Joueur in P.joueurs.values(): l.append([j.nom, preload("res://scripts/registre.gd").kilos(j.nom), j.mort])
+	for j: Joueur in P.joueurs.values(): l.append([j.nom, preload("res://scripts/registre.gd").kilos(j.nom), j.mort, P.histoire.attend.get(j.id, "personne") if P.histoire and P.histoire.attend.get(j.id, "") != "" else "personne"])
 	return l
 func tenir(libre := false) -> void: # le registre est à jour. Il l'est toujours.
 	page.ecrire(gens(), libre)
@@ -175,7 +175,7 @@ func dedans(j: Joueur) -> bool:
 	if not is_instance_valid(j) or not g or not j.is_inside_tree(): return false
 	var o := g.to_local(j.global_position)
 	return o.y > SOL - .4 and o.y < SOL + 2.6 and absf(o.x) < 4.4 and o.z < .3 and o.z > -8.2
-func ouverte() -> bool: return P.jour > 0 or P.histoire.mene() and P.histoire.n >= 8
+func ouverte() -> bool: return P.jour > 0 or P.histoire.mene() and P.histoire.apres("pas")
 
 func actions(j: Joueur, aj: Callable) -> void:
 	if j.global_position.distance_squared_to(g.global_position) > 200.: return

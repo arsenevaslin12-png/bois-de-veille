@@ -25,6 +25,13 @@ func _draw() -> void:
 	if j.froid: for i in 8: draw_rect(Rect2(Vector2.ONE * i * 8, S - Vector2.ONE * i * 16), Color(.75, .88, 1., (28. - j.chaleur) / 28. * (1. - i / 8.) * .16), false, 9.)
 	I.micro.dessiner(self)
 	P.reperes.dessiner(self, I.police, S)
+	if P.histoire.choix.size():
+		for i in P.histoire.choix.size():
+			var q := Vector2(S.x * .5 - 150., S.y * .60 + i * 46.)
+			draw_circle(q + Vector2(0, -8), 15., Color(0, 0, 0, .5))
+			ecrire(q + Vector2(-20, 0), str(i + 1), 22, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER, 40)
+			ecrire(q + Vector2(30, 0), P.histoire.choix[i], 26)
+	if P.histoire.scene in ["van", "epilogue"]: return
 	if I.page != "jeu" or j.mort: return
 	var x := 52.
 	if I.teinte > .05: incrustation(S, P)

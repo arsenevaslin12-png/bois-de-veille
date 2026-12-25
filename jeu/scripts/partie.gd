@@ -323,6 +323,7 @@ func _demarrer(l: Array, traitre: bool) -> void:
 	quotidien.demarrer()
 	if sauvegarde.attente.is_empty(): recit.debut()
 	histoire.debut()
+	memoire.visible = not histoire.mene() # les morts et les billets de l'ancien récit
 	rencontres.vider()
 	reperes.vider()
 	sauvegarde.debut()
@@ -911,7 +912,7 @@ func actions(j: Joueur) -> Dictionary:
 		l.append({n=n-priorite,tx=tx,k=k,a=a,d=d})
 	eaux.actions(j,aj)
 	if eaux.prises.has(j.id): return {} if l.is_empty() else l[0]
-	secte.actions(aj)
+	if not histoire.mene() or secte.marque: secte.actions(aj)
 	if not separe.actions(j,aj): grottes.actions(j,aj)
 	if not histoire.mene(): recit.actions(j,aj) # les billets au hasard brouillaient l'histoire
 	quotidien.actions(j,aj)
@@ -926,7 +927,7 @@ func actions(j: Joueur) -> Dictionary:
 	for i in betes.size():
 		if betes[i].mort and not betes[i].vide: aj.call(betes[i].lieu(), 1.9, "Dépecer", "depecer", [i], 3.2)
 	for k in pieces:
-		if not pieces[k].pose and pieces[k].porteur == 0 and j.porte == "" and not (histoire.mene() and histoire.n < {fusible = 3, courroie = 12}.get(k, 0)): aj.call(pieces[k].noeud.global_position, 1.9, "Prendre " + pieces[k].nom, "prendre", [k], .7)
+		if not pieces[k].pose and pieces[k].porteur == 0 and j.porte == "" and not (histoire.mene() and not histoire.apres(k)): aj.call(pieces[k].noeud.global_position, 1.9, "Prendre " + pieces[k].nom, "prendre", [k], .7)
 	var tr: Vector3 = lieux.L.gare.treuil
 	if j.porte != "" and pieces.has(j.porte): aj.call(tr, 2., "Monter " + pieces[j.porte].nom, "monter", [j.porte], 4.)
 	elif reste() == 0 and cable < 0.: aj.call(tr, 2., "Démarrer le téléphérique", "levier", [], 5.)
@@ -1166,7 +1167,8 @@ func arrivee() -> void: # la cabine est là
 	if traitre():
 		t_vote = 26.
 		rpc_tous("_vote", [debout().map(func(j): return [j.id, j.nom])])
-	else: rpc_tous("_fin", [true, "La cabine a franchi le col.\nEn bas, la station est éteinte depuis 1987." if histoire.mene() else "La cabine a franchi le col."])
+	elif histoire.mene(): histoire.finir()
+	else: rpc_tous("_fin", [true, "La cabine a franchi le col."])
 @rpc("authority", "call_local", "reliable")
 func _vote(l: Array) -> void:
 	if moi and moi.vivant(): interface.vote(l)

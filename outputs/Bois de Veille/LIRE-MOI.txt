@@ -8,9 +8,11 @@ Si Windows le demande, autorise le jeu sur le réseau privé.
 
 L'HISTOIRE
 
-Le téléphérique est en panne et c'est le seul chemin pour redescendre. Tu suis une seule histoire, du premier matin à la fin. L'objectif est en haut à gauche, le point rouge montre où aller. Il ne change plus selon l'endroit où tu es. Des poteaux indiquent les lieux aux croisements, et chaque bois a son nom.
+Tu as accepté un travail : garder un refuge de montagne jusqu'à jeudi. Un chauffeur t'y conduit. Dans le van, la souris tourne la tête, les touches 1 et 2 répondent. Ce que tu réponds sera retenu.
 
-À plusieurs, n'importe qui peut faire avancer l'étape pour tout le monde.
+Ensuite, une seule histoire, jusqu'à la fin. L'objectif est en haut à gauche, le point rouge montre où aller. Des poteaux indiquent les lieux aux croisements, et chaque bois a son nom.
+
+À plusieurs, n'importe qui peut faire avancer l'étape pour tout le monde. Chacun répond au chauffeur pour soi.
 
 COMMANDES SUR CLAVIER AZERTY
 
@@ -147,7 +149,3 @@ Trois failles mènent au même réseau : la faille gelée, le trou aux racines, 
 Approche-toi de l’ouverture et maintiens E. On peut ressortir ailleurs.
 Un passage est si bas qu’il faut s’accroupir. Sous terre, la bête ne voit
 que la lumière et entend tout : éteins ta lampe, ne cours pas, attends qu’elle passe.
-
-AU-DESSUS DU CHALET
-La première nuit, écoute le plafond. Le lendemain, l’échelle près de la bibliothèque mène quelque part : maintiens E pour monter.
-Le livre se lit avec E et se referme quand tu bouges. S’il ne reste qu’un joueur, le soir, il y a encore une place à table.

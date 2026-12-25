@@ -486,3 +486,8 @@ Bête, coups, blessures, fusil, portes, objets, neige qui cède, avalanche et co
 ## Tenues, tremplins, avalanche (24/12/2026)
 
 Doudounes, surpantalons, chaussures, sacs, relief et avalanche sont sculptés et calculés pour ce projet. Les visages restent ceux de MakeHuman (CC0 1.0), déjà crédités.
+
+
+## Van
+- D'après [2014 Fiat Ducato](https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01), razor24, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modèle remis à l'échelle, pièces mobiles séparées, matières et aménagement intérieur refaits.
+- L'empreinte sur la vitre et la balance ont été dessinées pour le jeu.

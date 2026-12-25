@@ -1,7 +1,7 @@
 extends Control
 ## Le registre d'Anselme : un nom, un poids, une date. La dernière page porte les noms des joueurs.
-const HIVER := [["R. Vasseur", 71, "3 mars"], ["Odile Perrin", 54, "9 mars"], ["le pisteur", 80, "14 mars"], ["M. Kern", 66, "21 mars"], ["Mme Kern", 58, "21 mars"], ["J. Tissot", 77, "2 avril"]]
-const SUITE := [["l’Anglais", 83, "déc. 94"], ["les deux frères", 139, "janv. 03"], ["la randonneuse", 57, "fév. 11"], ["l’équipe télé", 214, "déc. 19"]]
+# nom, à l'arrivée, à la fin, attendu par
+const AVANT := [["B. Lacaze", 74, 91, "personne"], ["Denis R.", 81, 96, "un frère, fâché"], ["Mme Oury", 62, 70, "ses voisins ?"], ["J. Tissot", 77, 102, "personne"], ["Claire M.", 57, 88, "son mari"], ["Paul M.", 78, 79, "sa femme"]]
 var gens := [] # [nom, kilos, rayé]
 var vierge := false # la ligne d'après, laissée libre
 var _p := SystemFont.new()
@@ -15,15 +15,16 @@ func ecrire(l: Array, libre := false) -> void:
 	gens = l
 	vierge = libre
 	queue_redraw()
-func _ligne(y: float, nom: String, k, d: String, raye: bool, frais := false) -> void:
-	var e := Color(.07, .075, .13, .92) if not frais else Color(.05, .05, .09)
-	var px := 37
-	draw_string(_p, Vector2(92 + _r.randf_range(-4, 4), y), nom, HORIZONTAL_ALIGNMENT_LEFT, 400, px, e)
-	if str(k) != "": draw_string(_p, Vector2(512 + _r.randf_range(-4, 4), y + _r.randf_range(-2, 2)), "%s kg" % k, HORIZONTAL_ALIGNMENT_LEFT, -1, px, e)
-	draw_string(_p, Vector2(668, y + _r.randf_range(-3, 3)), d, HORIZONTAL_ALIGNMENT_LEFT, -1, 32, e)
+func _mot(x: float, y: float, m: String, px: int, l := -1.) -> void:
+	draw_string(_p, Vector2(x + _r.randf_range(-3, 3), y + _r.randf_range(-2, 2)), m, HORIZONTAL_ALIGNMENT_LEFT, l, px, Color(.07, .075, .13, .92))
+func _ligne(y: float, l: Array, raye: bool) -> void:
+	_mot(92, y, l[0], 36, 250.)
+	_mot(330, y, str(l[1]), 36)
+	_mot(446, y, str(l[2]), 36)
+	_mot(566, y, l[3], 33, 330.)
 	if raye:
 		var a := PackedVector2Array()
-		for i in 24: a.append(Vector2(80 + i * 24.5, y - 12 + sin(i * .7) * 2.4 + _r.randf_range(-1.5, 1.5)))
+		for i in 13: a.append(Vector2(84 + i * 18.5, y - 12 + sin(i * .7) * 2.4 + _r.randf_range(-1.5, 1.5)))
 		draw_polyline(a, Color(.06, .05, .08, .95), 4.2, true)
 func _draw() -> void:
 	_r.seed = 87
@@ -34,19 +35,18 @@ func _draw() -> void:
 	for q in [Vector2(840, 1190), Vector2(60, 1100), Vector2(720, 90)]:
 		for i in 14: draw_circle(q, 34. + i * 9., Color(.30, .17, .07, .022))
 	for y in range(150, 1220, 62): draw_line(Vector2(0, y + 14), Vector2(900, y + 14), Color(.22, .30, .42, .30), 1.6)
-	draw_line(Vector2(76, 0), Vector2(76, 1240), Color(.55, .14, .12, .42), 2.)
-	draw_string(_p, Vector2(92, 102), "Hiver 87. Nous étions 31.", HORIZONTAL_ALIGNMENT_LEFT, -1, 41, Color(.07, .075, .13, .92))
-	var y := 164.
-	for l in HIVER:
-		_ligne(y, l[0], l[1], l[2], true)
+	for x in [76, 316, 432, 550]: draw_line(Vector2(x, 0 if x == 76 else 100), Vector2(x, 1240), Color(.55, .14, .12, .42 if x == 76 else .22), 2.)
+	_mot(92, 84, "Gardiens", 44)
+	_mot(318, 146, "arrivé", 27)
+	_mot(440, 146, "à la fin", 27)
+	_mot(566, 146, "attendu par", 27)
+	var y := 226.
+	for l in AVANT:
+		_ligne(y, l, l[0] == "Paul M.")
 		y += 62
-	draw_string(_p, Vector2(92, y), "Il en reste sept. On a faim.", HORIZONTAL_ALIGNMENT_LEFT, -1, 37, Color(.07, .075, .13, .92))
-	y += 62
-	for l in SUITE:
-		_ligne(y, l[0], l[1], l[2], true)
-		y += 62
-	y += 22
+	_mot(566, y - 62 + 44, "plus personne", 26)
+	y += 74
 	for g in gens:
-		_ligne(y, g[0], g[1], "21 déc.", g[2], true)
+		_ligne(y, [g[0], g[1], "", g[3] if g.size() > 3 else "personne"], g[2])
 		y += 62
-	if vierge: draw_string(_p, Vector2(668, y), "jeudi", HORIZONTAL_ALIGNMENT_LEFT, -1, 32, Color(.05, .05, .09))
+	if vierge: _mot(92, y, "jeudi", 32)

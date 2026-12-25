@@ -945,6 +945,10 @@ func zones() -> void:
 	await load("res://outils/zones.gd").new().lancer(self)
 func retours() -> void:
 	await load("res://outils/retours.gd").new().lancer(self)
+func van() -> void:
+	await load("res://outils/van.gd").new().lancer(self)
+func percees() -> void:
+	await load("res://outils/percees.gd").new().lancer(self)
 func bloque() -> void:
 	await load("res://outils/bloque.gd").new().lancer(self)
 func combles() -> void:

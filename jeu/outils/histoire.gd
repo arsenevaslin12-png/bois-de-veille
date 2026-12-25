@@ -29,16 +29,25 @@ func _faire(max_: float) -> bool: # tenir E jusqu'à ce que l'étape change
 	P.auto_e = false
 	print("HISTOIRE ", n, " ", Histoire.ETAPES[n][0], " : ", "ok" if P.histoire.n != n else "BLOQUÉ, action « %s »" % P.moi.action.get("tx", P.moi.action), "  %.1f s, %.1f h" % [P.t_jeu - a, P.ciel.heure])
 	return P.histoire.n != n
+func _peser(k: String) -> void:
+	var c := P.combles.g
+	P.moi.global_position = c.to_global(Histoire.BALANCE + Vector3(.75, 0, 0))
+	_regarder(P.histoire.cadran.global_position)
+	await _attendre(.4)
+	await _faire(6.)
+	await _attendre(.8)
+	await _photo("pesee" + k)
+	await _attendre(3.)
 func lancer(essai) -> void:
 	e = essai
 	P = e.P
 	var H := P.histoire
 	var c := P.combles.g
 	P.interface.teinte = .4
-	await _attendre(2.)
-	await _photo("ouverture")
-	await _attendre(11.5)
-	await _photo("depart")
+	H.van.ranger()
+	H.attend[1] = "une sœur"
+	H.charger({n = 1})
+	P.ciel.heure = 9.
 	await _aller(c.to_global(Vector3(-.4, 1.2, -2.6)), Vector3.ZERO)
 	P.moi.global_position = c.to_global(Vector3(-.2, .05, -2.4))
 	await _faire(4.)
@@ -49,6 +58,7 @@ func lancer(essai) -> void:
 	await _faire(5.)
 	await _attendre(3.)
 	await _photo("mireille")
+	for k in ["1"]: await _peser(k)
 	var b: Vector3 = H.billot.global_position
 	await _aller(b + Vector3.UP * .5, c.global_basis.x * 1.3)
 	await _photo("billot")
@@ -114,6 +124,7 @@ func lancer(essai) -> void:
 	await _attendre(.85)
 	await _photo("manteaux2")
 	await _attendre(9.)
+	await _peser("2")
 	print("HISTOIRE matin, jour ", P.jour, " heure ", P.ciel.heure, " dedans ", P.lieux.dedans(P.moi.global_position))
 	await _photo("matin")
 	P.moi.global_position = c.to_global(Vector3(1.0, .05, -3.0))
@@ -132,9 +143,9 @@ func lancer(essai) -> void:
 	_regarder(H.paul.global_position + Vector3.UP * 1.4)
 	await _attendre(.4)
 	await _photo("paul2")
-	for k in ["courroie", "pose2"]:
+	for k in ["courroie", "enferme", "pose2"]:
 		var o: Array = H.objectif()
-		P.moi.global_position = P.lieux.vers("col", Vector3(.45, .05, -2.0)) if k == "courroie" else o[1] + Vector3(0, .3, -1.)
+		P.moi.global_position = P.lieux.vers("col", Vector3(.45, .05, -2.0)) if k == "courroie" else P.lieux.L.col.porte + Vector3(0, .3, 0) if k == "enferme" else o[1] + Vector3(0, .3, -1.)
 		P.monde.suivre(P.moi.global_position)
 		_regarder(o[1])
 		await _attendre(.4)
@@ -152,8 +163,8 @@ func lancer(essai) -> void:
 	for k in 400:
 		P.moi.vie = 100.
 		P.moi.invul = 9.
-		if P.fini: break
+		if P.fini or H.scene == "epilogue": break
 		await _attendre(.5)
-	print("HISTOIRE fin ", P.fini)
+	print("HISTOIRE scène ", H.scene, " fini ", P.fini)
 	await e.get_tree().create_timer(4.).timeout
 	await _photo("fin")
