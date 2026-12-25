@@ -708,6 +708,8 @@ func reseau(dt: float) -> void:
 @rpc("any_peer", "unreliable_ordered")
 func _etat(o: Vector3, r: float, p: float, d: int, arme: String, te: float, sante: float) -> void:
 	var j: Joueur = joueurs.get(multiplayer.get_remote_sender_id())
+	if not o.is_finite() or not is_finite(r) or not is_finite(p) or not is_finite(sante) or not is_finite(te): return
+	if not Grottes.dans(o) and maxf(absf(o.x), absf(o.z)) > 210.: return
 	if not j or j.local or not arme in ["lampe", "arc", "fusil"]: return
 	j.cible_p = o
 	j.cible_r = r
@@ -964,6 +966,18 @@ func _demande(k: String, a: Array) -> void:
 	if hote() and j: executer(k, a, j)
 func executer(k: String, a: Array, j: Joueur) -> void: # hôte : vérifie, puis annonce à tous
 	if not en_jeu or not j or j.mort or j.terre > 0.: return
+	if k == "baliser":
+		if a.size() != 1 or not a[0] is Vector3 or t_jeu < j.prochain_signal: return
+		var direction: Vector3 = a[0]
+		if not direction.is_finite() or not is_equal_approx(direction.length_squared(), 1.): return
+		j.prochain_signal = t_jeu + 1.5
+		var origine := j.tete.global_position
+		var rayon := PhysicsRayQueryParameters3D.create(origine, origine + direction * 90., 1, [j.get_rid()])
+		var contact := get_world_3d().direct_space_state.intersect_ray(rayon)
+		# Vers le ciel, demander le regroupement à sa propre position.
+		var point: Vector3 = contact.get("position", j.global_position)
+		rpc_tous("_balise_equipe", [j.id, point])
+		return
 	if prises.demander(k,a,j): return
 	if k == "histoire":
 		histoire.demander(a, j)
@@ -1040,7 +1054,10 @@ func executer(k: String, a: Array, j: Joueur) -> void: # hôte : vérifie, puis 
 				rpc_tous("_ote_fleche", [x])
 				donner(j, {fleches = 1})
 		"relever":
-			if joueurs.has(x) and joueurs[x].terre > 0.: rpc_tous("_releve", [x])
+			var victime: Joueur = joueurs.get(x)
+			if victime and victime != j and victime.terre > 0. and not victime.mort:
+				if victime.global_position.distance_squared_to(j.global_position) <= 2.6 * 2.6:
+					rpc_tous("_releve", [x])
 		"tombe": rpc_tous("_terre" if en_ligne() and debout().size() > 1 else "_mort", [j.id])
 		"dormir": rpc_tous("_matin", [])
 		"appeler":
@@ -1122,10 +1139,20 @@ func _ote_fleche(n: String) -> void:
 			fleches.erase(f)
 			f.queue_free()
 @rpc("authority", "call_local", "reliable")
+func _balise_equipe(i: int, point: Vector3) -> void:
+	var auteur: Joueur = joueurs.get(i)
+	if not auteur or not auteur.vivant(): return
+	auteur.point_equipe = point
+	auteur.signal_fin = t_jeu + 9.
+	Sons.jouer("declic", null, -16., 1.24)
+
+@rpc("authority", "call_local", "reliable")
 func _terre(i: int) -> void:
 	var j: Joueur = joueurs[i]
 	survie.deposer(j)
 	j.terre = 45.
+	j.secours_fin = t_jeu + j.terre
+	j.signal_fin = -1.
 	j.corps.geste("chute")
 	Sons.jouer("douleur", j.global_position, 4., .92, 80.)
 @rpc("authority", "call_local", "reliable")

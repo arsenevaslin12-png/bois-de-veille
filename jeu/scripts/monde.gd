@@ -97,6 +97,7 @@ func _ready() -> void:
 	preload("res://scripts/eaux.gd").creuser(self)
 	terrain()
 	lointain()
+	preload("res://scripts/lisiere_vallee.gd").installer(self)
 	falaises = preload("res://scripts/falaises.gd").new()
 	add_child(falaises)
 	falaises.installer(self, null)

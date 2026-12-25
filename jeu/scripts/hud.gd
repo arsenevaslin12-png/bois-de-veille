@@ -62,7 +62,58 @@ func _draw() -> void:
 	if not j.action.is_empty(): var q := Vector2(S.x * .5, S.y * .66); arc(q, 21., j.progres, Color.WHITE, 4.); draw_circle(q, 16., Color(0, 0, 0, .5)); ecrire(q + Vector2(-20, 8), "E", 23, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER, 40); ecrire(q + Vector2(-200, 52), j.action.tx, 23, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER, 400)
 	if j.action.has("autre"):
 		ecrire(Vector2(S.x*.5-250,S.y*.66+78),"Tab    "+str(j.action.autre),17,Color(1.,.92,.8,.86),HORIZONTAL_ALIGNMENT_CENTER,500)
-	for v in P.joueurs.values(): if v != j and not v.mort: var p3: Vector3 = v.global_position + Vector3.UP * 2.05; if not get_viewport().get_camera_3d().is_position_behind(p3): var p := get_viewport().get_camera_3d().unproject_position(p3); ecrire(p + Vector2(-80, 0), v.nom + ("  à terre" if v.terre > 0. else ""), 17, v.couleur.lerp(Color.WHITE, .6), HORIZONTAL_ALIGNMENT_CENTER, 160)
+	_equipe(P, j, S)
+
+func _equipe(partie: Partie, moi: Joueur, ecran: Vector2) -> void:
+	var vue := get_viewport().get_camera_3d()
+	if not vue: return
+	var bord := maxf(absf(moi.global_position.x), absf(moi.global_position.z))
+	if bord > 185. and not Grottes.dans(moi.global_position):
+		var texte := "Fin du balisage   ·   Reviens vers la vallée"
+		ecrire(Vector2(0, ecran.y * .18), texte, 19, Color(1.,.79,.5,smoothstep(185.,194.,bord)), HORIZONTAL_ALIGNMENT_CENTER, ecran.x)
+	elif partie.joueurs.size() > 1 and partie.t_jeu < 18.:
+		ecrire(Vector2(0, ecran.y * .18), "Clic molette   ·   Signaler à l’équipe", 18, Color(.83,.9,1.), HORIZONTAL_ALIGNMENT_CENTER, ecran.x)
+	var occupes: Array[Vector2] = []
+	for v: Joueur in partie.joueurs.values():
+		if v.mort: continue
+		var secours := v.terre > 0.
+		var repere := v.signal_fin > partie.t_jeu and not secours
+		if not repere and v == moi and not secours: continue
+		var cible := v.point_equipe + Vector3.UP * .45 if repere else v.global_position + Vector3.UP * (1. if secours else 2.05)
+		var d := cible.distance_to(moi.global_position)
+		var couleur := v.couleur.lerp(Color.WHITE, .58)
+		var derriere := vue.is_position_behind(cible)
+		if not repere and not secours:
+			if d < 30. and not derriere:
+				ecrire(vue.unproject_position(cible) - Vector2(90, 0), v.nom, 16, couleur, HORIZONTAL_ALIGNMENT_CENTER, 180)
+			continue
+		var q := vue.to_local(cible)
+		var centre := ecran * .5
+		var p := centre + Vector2(0, ecran.y * .26)
+		if v != moi or not secours:
+			if q.z < -.05: p = vue.unproject_position(cible)
+			else: p = centre + Vector2(q.x, maxf(.2, q.z)).normalized() * ecran.length()
+		var pos := p.clamp(Vector2(125,155), ecran - Vector2(125,145))
+		for autre in occupes:
+			if absf(pos.x-autre.x)<200. and absf(pos.y-autre.y)<42.:
+				pos.y += -46. if pos.y > centre.y else 46.
+		occupes.append(pos)
+		var texte := "%s   ·   %d m" % [v.nom, roundi(d)]
+		if secours:
+			couleur = Color(1.,.48,.29)
+			var delai := ceili(maxf(0., v.secours_fin - partie.t_jeu))
+			texte = "À terre   ·   %d s" % delai if v == moi else "%s   ·   %d s" % [texte, delai]
+		else:
+			couleur.a = minf(1., v.signal_fin - partie.t_jeu)
+		draw_circle(pos, 10., Color(.03,.04,.05,.79*couleur.a))
+		if secours:
+			draw_line(pos-Vector2(5,0),pos+Vector2(5,0),couleur,3.)
+			draw_line(pos-Vector2(0,5),pos+Vector2(0,5),couleur,3.)
+		else: draw_arc(pos, 6., 0, TAU, 16, couleur, 2., true)
+		if p.distance_to(pos)>24.:
+			var axe := (p-pos).normalized()
+			draw_line(pos+axe*12.,pos+axe*20.,couleur,3.,true)
+		ecrire(pos-Vector2(120,14), texte, 17, couleur, HORIZONTAL_ALIGNMENT_CENTER,240)
 ## L'incrustation de la caméra : l'enregistrement, la date, l'heure et la batterie.
 func incrustation(S: Vector2, P: Partie) -> void:
 	var h: float = P.ciel.heure

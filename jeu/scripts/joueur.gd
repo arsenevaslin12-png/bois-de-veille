@@ -5,6 +5,11 @@ var variante := 0
 var rondins := 0
 var plan := "abri"
 var fagot: Node3D
+# Temps locaux, seul l’hôte accepte les demandes et fixe la position.
+var prochain_signal := -1.
+var signal_fin := -1.
+var point_equipe := Vector3.ZERO
+var secours_fin := -1.
 var dernier_geste := ""
 var choix_geste := ""
 var attente_e := false
@@ -36,6 +41,9 @@ func _unhandled_input(e: InputEvent) -> void:
 	if e is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		var k := .0021 * (.45 if armes.visee > .5 else .7 if armes.tend > .3 else 1.) * partie.sensibilite; rotation.y -= e.relative.x * k; var avant := pitch; pitch = clampf(pitch - e.relative.y * k, -1.45, 1.40); viseur += Vector2(-e.relative.x * k, pitch - avant); armes.regard += Vector2(e.relative.x, e.relative.y) * .0011
 	if not vivant() or not bouge or partie.prises.tient(id): return
+	if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_MIDDLE:
+		partie.demander("baliser", [-cam.global_basis.z])
+		return
 	if partie.veille.jumelles: return
 	if e is InputEventKey and e.pressed and not e.echo and e.physical_keycode==KEY_TAB:
 		choix_geste=action.get("autre","")
@@ -108,7 +116,11 @@ func piloter(dt: float) -> void:
 	var vh := Vector3(velocity.x, 0, velocity.z)
 	for i in get_slide_collision_count(): # on bouscule ce qui est léger
 		var c := get_slide_collision(i); var r := c.get_collider() as RigidBody3D; if r: r.apply_impulse(-c.get_normal() * vh.length() * minf(r.mass, 3.) * .25, c.get_position() - r.global_position)
-	if not Grottes.dans(global_position): global_position.x = clampf(global_position.x, -205, 205); global_position.z = clampf(global_position.z, -205, 205)
+	if not Grottes.dans(global_position):
+		var bord := preload("res://scripts/lisiere_vallee.gd")
+		velocity = bord.freiner(global_position, velocity, dt)
+		# Filet de sécurité pour les chutes et les téléportations.
+		global_position = bord.contenir(global_position)
 	var s := W.sol(global_position.x, global_position.z); if global_position.y < s - .5: global_position.y = s + .1
 	var h := 1.02 if accroupi else .34 if terre > 0. else 1.53; h = partie.quotidien.hauteur(self,h); hauteur = lerpf(hauteur, h, 1. - exp(-dt * 8.)); forme.height = maxf(.7, hauteur + .12); capsule.position.y = forme.height * .5; vplonge += (-plonge * 190. - vplonge * 19.) * dt; plonge += vplonge * dt
 	viseur = (viseur * exp(-dt * lerpf(5.4, 15., armes.visee))).limit_length(.20) * (1. if partie.interface.teinte > .05 else 0.)
