@@ -15,6 +15,7 @@ func _ready() -> void:
 	for tache in photos:
 		if WorkerThreadPool.wait_for_task_completion(tache) != OK: get_tree().quit(1)
 	await Sons.terminer_essai()
+	if P.arg.has("fermer"): await P.fermer()
 	get_tree().quit()
 func img(n: int) -> void:
 	for i in n: await get_tree().process_frame
@@ -938,6 +939,14 @@ func avalanche() -> void:
 	await load("res://outils/avalanche.gd").new().lancer(self)
 func derive() -> void:
 	await load("res://outils/derive.gd").new().lancer(self)
+func histoire() -> void:
+	await load("res://outils/histoire.gd").new().lancer(self)
+func zones() -> void:
+	await load("res://outils/zones.gd").new().lancer(self)
+func retours() -> void:
+	await load("res://outils/retours.gd").new().lancer(self)
+func bloque() -> void:
+	await load("res://outils/bloque.gd").new().lancer(self)
 func combles() -> void:
 	await load("res://outils/combles.gd").new().lancer(self)
 func gore() -> void:

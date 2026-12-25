@@ -47,6 +47,6 @@ func _draw() -> void:
 		y += 62
 	y += 22
 	for g in gens:
-		_ligne(y, g[0], g[1], "24 déc.", g[2], true)
+		_ligne(y, g[0], g[1], "21 déc.", g[2], true)
 		y += 62
 	if vierge: draw_string(_p, Vector2(668, y), "jeudi", HORIZONTAL_ALIGNMENT_LEFT, -1, 32, Color(.05, .05, .09))

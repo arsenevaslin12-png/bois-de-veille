@@ -238,7 +238,7 @@ func _texte(id: String, j: Joueur, s: Dictionary) -> String:
 		"coffre": return "" if usages.has(id) else "Fouiller le meuble"
 		"siege": return "Se lever" if s.assis!="" else "S’asseoir"
 		"lampe": return "Rallumer la lampe" if usages.has(id) else "Éteindre la lampe"
-		"lit": return "Dormir jusqu’au matin" if p.ciel.nuit()>.5 else "Dormir deux heures"
+		"lit": return "Dormir jusqu’au matin" if p.ciel.nuit()>.5 else "Dormir jusqu’au soir"
 		"linge": return "Étendre les habits mouillés" if s.humide>5. and s.seche<=0. else ""
 		"sechoir":
 			if sechoirs.has(id):
@@ -621,6 +621,9 @@ func _camp(j: Joueur, s: Dictionary, forcer: bool) -> void:
 
 func _dormir(j: Joueur) -> void:
 	var nuit := p.ciel.nuit()>.5
+	if p.histoire.mene():
+		_dire(j,"Pas maintenant.")
+		return
 	if p.wendigo and p.wendigo.visible and p.wendigo.position.distance_to(j.position)<40.:
 		_dire(j,"Des pas dehors.")
 		return
@@ -631,7 +634,7 @@ func _dormir(j: Joueur) -> void:
 				_dire(j,"Attendre que chacun rejoigne son lit.")
 				return
 	entente.clear()
-	var heures := fposmod(7.25-p.ciel.heure,24.) if nuit else minf(2.,18.5-p.ciel.heure)
+	var heures := fposmod(7.25-p.ciel.heure,24.) if nuit else maxf(0.,18.2-p.ciel.heure)
 	if heures<=.01: return
 	var duree := heures*55./(1.35 if nuit else 1.)
 	for s in sacs.values():
@@ -656,6 +659,7 @@ func _reveil(h: float, jour: int, heures: float, duree: float) -> void:
 	p.ciel.heure = h
 	p.jour = jour
 	p.etait_nuit = p.ciel.nuit()>.5
+	p.interface.dire("Il est %d h %02d." % [int(h), int(fmod(h, 1.) * 60.)], 4.)
 	p.vivants.horloge += duree
 	for f in p.lieux.foyers: f.feu = maxf(0.,f.feu-duree)
 	for autre: Joueur in p.debout():

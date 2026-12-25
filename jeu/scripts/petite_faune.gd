@@ -182,6 +182,44 @@ func _neige(origine: Vector3) -> void:
 		n.emitting=true
 		return
 
+var _chutes := []
+## Une balle ou une flèche passe : l'oiseau tombe pour de vrai, les autres s'envolent.
+func toucher(o: Vector3, d: Vector3, portee: float, serre: float) -> bool:
+	for b in animaux:
+		if b.etat=="cache" or not b.noeud.visible: continue
+		var v: Vector3=b.noeud.global_position-o
+		var l:=v.dot(d)
+		if l<0. or l>portee or (v-d*l).length()>TAILLE.get(b.espece,.3)*.5+serre*(1.+l*.03): continue
+		var ou: Vector3=b.noeud.global_position
+		var c:=_formes.creer(b.espece,self)
+		c.noeud.global_transform=b.noeud.global_transform
+		c.noeud.visible=true
+		_cacher(b,150.)
+		_chutes.append({n=c.noeud,v=d*2.2+Vector3.UP*1.4,r=Vector3(_r.randf_range(-9,9),_r.randf_range(-6,6),_r.randf_range(-9,9)),t=0.})
+		if b.espece in ["ecureuil","souris"]: Effets.gerbe(_p,ou,Vector3.UP,"sang",.5)
+		else: Effets.plumes(_p,ou,d,14)
+		Sons.jouer("gicle",ou,-8.,1.5,30.)
+		tir(ou)
+		return true
+	return false
+func _tomber(dt: float) -> void:
+	for c in _chutes:
+		c.t+=dt
+		var q: Vector3=c.n.global_position
+		var bas:=_monde.sol(q.x,q.z)+_monde.neige(q.x,q.z)*.85+.03
+		if c.v!=Vector3.ZERO:
+			c.v.y-=9.8*dt
+			q+=c.v*dt
+			c.n.rotation+=c.r*dt
+			if q.y<=bas:
+				q.y=bas
+				c.v=Vector3.ZERO
+				Effets.gerbe(_p,q,Vector3.UP,"neige",.4)
+				Sons.jouer("choc_mou",q,-14.,1.5,14.)
+			c.n.global_position=q
+		if c.t>120.: c.n.queue_free()
+	_chutes=_chutes.filter(func(c): return c.t<=120.)
+
 func tir(origine: Vector3) -> void:
 	if not _camera or _oreille.distance_squared_to(origine)>65.*65.: return
 	_fuite=6.
@@ -637,6 +675,7 @@ func actualiser(dt: float, alerte: bool) -> void:
 	if not _camera: return
 	_oreille=_camera.global_position
 	_t+=dt
+	_tomber(dt)
 	_fuite=maxf(0.,_fuite-dt)
 	_nuit=_p.ciel.nuit()>.5
 	if alerte and not silence:

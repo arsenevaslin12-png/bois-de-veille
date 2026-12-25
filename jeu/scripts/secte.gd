@@ -48,6 +48,9 @@ var _prochain_chant := 0.
 var _attente_depart := 0.
 var _papier: Control
 var _voix := AudioStreamPlayer3D.new()
+var _fixe := -9.        # ils se sont tus, ils nous regardent
+var _fixe_qui: Joueur
+var _dit := false
 var _tirage := RandomNumberGenerator.new()
 
 func installer(partie: Partie) -> void:
@@ -334,6 +337,18 @@ func _entonner() -> void:
 func _avancer(dt: float) -> void:
 	if p.ciel.nuit()<.46 and phase!=JOUR: _changer(JOUR)
 	elif p.ciel.nuit()>.72 and phase==JOUR: _changer(VEILLE)
+	if phase==JOUR: # on entre dans leur clairière en plein jour : tout s'arrête
+		for j: Joueur in p.joueurs.values():
+			if not j.vivant(): continue
+			for i in TAILLE:
+				var d:=groupe[i].position.distance_to(j.position)
+				if d<15. or (d<26. and _fixe>temps) or (esprits[i].vue>temps-.6 and d<24.):
+					_fixe=temps+3.5
+					_fixe_qui=j
+			if _fixe>temps and _fixe_qui==j and not _dit and groupe[4].position.distance_to(j.position)<11.:
+				_dit=true
+				if p.en_ligne(): _parler.rpc()
+				else: _parler()
 	attente=maxf(0.,attente-dt)
 	arret=attente>0.
 	if not arret: ecoule+=dt
@@ -380,6 +395,9 @@ func _avancer(dt: float) -> void:
 			_deplacer(i,a.pas)
 			a.pas=0.
 
+@rpc("authority","call_local","reliable")
+func _parler() -> void:
+	if p.moi and p.moi.position.distance_to(groupe[4].position)<20.: p.interface.dire("Une femme : Pas encore. Ce soir.",3.4)
 func _alerter(i: int, point: Vector3) -> void:
 	var a:=esprits[i]
 	if a.transmis>temps: return
@@ -513,6 +531,13 @@ func _decider(i: int) -> void:
 	a.lampe=phase!=JOUR and i in [0,2,3] and not (i==3 and ((a.fin>temps and d<14.) or (a.piste.is_finite() and p.vivants.horloge-a.trace<8.)))
 	a.regard=a.vu if a.fin>temps else camp
 	a.but=o
+	if phase==JOUR and _fixe>temps and a.danger<=temps and is_instance_valid(_fixe_qui):
+		# Immobiles tant qu'on les regarde. Dès qu'on tourne la tête, ils se rapprochent.
+		a.action=""
+		a.regard=_fixe_qui.position+Vector3.UP*1.5
+		var vers:=o.distance_to(_fixe_qui.position)
+		if vers>3.4+i*.35 and not p.voit_joueur(o+Vector3.UP*1.2): a.but=_fixe_qui.position
+		return
 	if a.danger>temps or a.recul>temps or (proche and i==0 and d<9.) or (i==1 and not a.charge and proche):
 		a.action="fuit" if i!=0 or a.danger>temps else "recule"
 		a.but=o+(o-a.vu).normalized()*6.

@@ -6,6 +6,7 @@ func arc(c: Vector2, r: float, k: float, col: Color, e := 3.5) -> void: draw_arc
 func ecrire(p: Vector2, s: String, taille: int, c := Color.WHITE, al := HORIZONTAL_ALIGNMENT_LEFT, l := -1.) -> void: draw_string_outline(I.police, p, s, al, l, taille, 5, Color(0, 0, 0, .45 * c.a)); draw_string(I.police, p, s, al, l, taille, c)
 func objectif() -> Array: # [texte, position]
 	var P := I.partie; var j := P.moi; var L := P.lieux.L
+	if P.histoire.mene(): return P.histoire.objectif()
 	if P.cable > 0.: return ["Tiens jusqu'à l'arrivée : %d s" % ceili(P.cable), L.gare.dedans]
 	if j.porte != "": return ["Monte %s au téléphérique" % P.pieces[j.porte].nom, L.gare.treuil]
 	var choix: Array = P.recit.objectif()
@@ -23,6 +24,7 @@ func _draw() -> void:
 	if I.rouge > 0. or j.vie < 35.: var a := maxf(I.rouge * .5, (35. - j.vie) / 35. * (.22 + .08 * sin(t * 5.))); for i in 10: draw_rect(Rect2(Vector2.ONE * i * 9, S - Vector2.ONE * i * 18), Color(.45, .02, .01, a * (1. - i / 10.) * .35), false, 10.)
 	if j.froid: for i in 8: draw_rect(Rect2(Vector2.ONE * i * 8, S - Vector2.ONE * i * 16), Color(.75, .88, 1., (28. - j.chaleur) / 28. * (1. - i / 8.) * .16), false, 9.)
 	I.micro.dessiner(self)
+	P.reperes.dessiner(self, I.police, S)
 	if I.page != "jeu" or j.mort: return
 	var x := 52.
 	if I.teinte > .05: incrustation(S, P)
@@ -35,7 +37,8 @@ func _draw() -> void:
 	if j.armes.visee < .5 and not P.ski.dehors: draw_circle(S * .5, 2.2, Color(1, 1, 1, .75 if j.armes.cour != "lampe" else .35))
 	# objectif
 	var o := objectif(); var m: Vector3 = o[1] + Vector3.UP * 1.2; var d := j.global_position.distance_to(o[1]); ecrire(Vector2(44, 62), o[0], 26); va = d
-	if P.t_jeu<15. and P.jour==0: ecrire(Vector2(44,94),"Maintiens E pour agir, Échap pour les touches",20,Color(1.,1.,1.,.72))
+	if o.size() > 2 and o[2] != "": ecrire(Vector2(44, 94), o[2], 20, Color(1., 1., 1., .75))
+	elif P.t_jeu<15. and P.jour==0: ecrire(Vector2(44,94),"Maintiens E pour agir, Échap pour les touches",20,Color(1.,1.,1.,.72))
 	if P.veille.carte and Input.is_key_pressed(KEY_M):
 		relever(S,P,j,o[1])
 		return
@@ -59,7 +62,7 @@ func incrustation(S: Vector2, P: Partie) -> void:
 	var c := Color(.93, .96, .93, .82 * minf(1., I.teinte * 1.6))
 	var o := Vector2(S.x - 330., 62.)
 	if fmod(t, 1.6) < 1.1: draw_circle(o + Vector2(-16., -7.), 5.5, Color(.88, .12, .09, c.a))
-	ecrire(o, "REC   %02d/12   %02d:%02d" % [23 + P.jour, int(h), int(fmod(h, 1.) * 60.)], 21, c)
+	ecrire(o, "REC   %02d/12   %02d:%02d" % [21 + P.jour, int(h), int(fmod(h, 1.) * 60.)], 21, c)
 	var b := o + Vector2(236., -16.)
 	draw_rect(Rect2(b, Vector2(34., 16.)), c, false, 2.)
 	draw_rect(Rect2(b + Vector2(35., 5.), Vector2(3., 6.)), c)

@@ -58,6 +58,7 @@ func _physics_process(dt: float) -> void:
 	v *= 1. - .05 * dt
 	var a := global_position
 	var b := a + v * dt
+	partie.petite_faune.toucher(a, v.normalized(), a.distance_to(b), .07)
 	var sauf: Array[RID] = []
 	if is_instance_valid(de): sauf.append(de.get_rid())
 	var h := get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(a, b, 1 | 2 | 4 | 8, sauf))

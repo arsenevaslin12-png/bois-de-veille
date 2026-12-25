@@ -72,7 +72,7 @@ func _proche(q: Vector3) -> Joueur:
 	return r
 
 func actions(j: Joueur, aj: Callable) -> void:
-	if not o.visible or demasque or o.nocturne == 1 or etat in ["part", "marque", "veille", "fuit"]: return
+	if P.histoire.mene() or not o.visible or demasque or o.nocturne == 1 or etat in ["part", "marque", "veille", "fuit"]: return
 	if o.position.distance_to(j.global_position) > 2.6: return
 	if not connu: aj.call(o.position, 2.4, "Parler", "ami", [0], .4)
 	else:
@@ -121,7 +121,7 @@ func _parler(k: String, id: int) -> void:
 	P.interface.dire(PHRASES.get(k, k), 4.6)
 
 func actualiser(dt: float) -> void:
-	if not P.moi: return
+	if not P.moi or P.histoire.mene(): return
 	if P.hote(): _vivre(dt)
 	elif _net.size():
 		var k := 1. - exp(-dt * 10.)
@@ -147,7 +147,7 @@ func actualiser(dt: float) -> void:
 func _place(l: Array) -> void: if l.size() == 7: _net = l
 
 func _vivre(dt: float) -> void:
-	if P.arg.has("essai") and P.arg.essai != "ami": return
+	if P.arg.has("essai") and P.arg.essai != "ami" or P.histoire.mene(): return
 	var h := P.ciel.heure
 	var nuit := h > 20.6 or h < 5.2
 	_t -= dt

@@ -52,7 +52,7 @@ func titre(m := "") -> void:
 		bouton("Continuer seul", func(): partie.sauvegarde.reprendre(false)).grab_focus()
 		bouton("Nouvelle partie", func(): partie.seul())
 	else: bouton("Jouer seul", func(): partie.seul()).grab_focus()
-	bouton("Créer une partie", creer); bouton("Rejoindre", rejoindre); bouton("Commandes", commandes); bouton("Quitter", func(): get_tree().quit())
+	bouton("Créer une partie", creer); bouton("Rejoindre", rejoindre); bouton("Commandes", commandes); bouton("Quitter", func(): partie.fermer())
 func commandes(retour := Callable()) -> void:
 	vider()
 	resserrer()

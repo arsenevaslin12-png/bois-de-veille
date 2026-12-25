@@ -1,18 +1,16 @@
 BOIS DE VEILLE
-La première nuit • Édition Windows du 24 décembre 2026
+La première nuit • Édition Windows du 25 décembre 2026
 
 JOUER
 
 Ouvre « Bois de Veille.exe ». Garde le .pck et les notices dans le même dossier.
 Si Windows le demande, autorise le jeu sur le réseau privé.
 
-POUR COMMENCER
+L'HISTOIRE
 
-Tu prends la garde au chalet des Meules. Ton travail du jour s'affiche en haut à gauche. Suis le repère, approche-toi et maintiens E sur l'objet. Tab fait défiler les gestes possibles à portée. Le soir, garde du bois, de l'eau et un toit à proximité.
+Le téléphérique est en panne et c'est le seul chemin pour redescendre. Tu suis une seule histoire, du premier matin à la fin. L'objectif est en haut à gauche, le point rouge montre où aller. Il ne change plus selon l'endroit où tu es. Des poteaux indiquent les lieux aux croisements, et chaque bois a son nom.
 
-Avec N, tu peux changer de cap en route. Ta ronde et l'enquête restent ouvertes. Les lieux du fusible, de la courroie, des billets et de la malle changent selon la partie. Le premier billet ne dit pas toujours la vérité.
-
-Tu peux réparer le téléphérique, descendre par la mine, partir en motoneige ou guider les secours avec la radio et deux feux. Tu peux aussi aider les porteurs, les dénoncer, apaiser la bête, la chasser puis consigner sa mort au poste, ou tenir quatre nuits et franchir le col.
+À plusieurs, n'importe qui peut faire avancer l'étape pour tout le monde.
 
 COMMANDES SUR CLAVIER AZERTY
 
@@ -35,7 +33,7 @@ Avec un rondin en main, K donne du petit bois. Les mains libres, U choisit une r
 
 Près du feu, L remet du bois et Maj + L couvre les braises. Face à une porte, L barricade, décloue ou répare. Maj + L force la serrure. Fouille les caisses et les valises pour trouver de la corde et des piles.
 
-Maintiens E près d'un lit ou dans un abri pour dormir. De jour, tu peux te reposer jusqu'à deux heures. La nuit, tu te réveilles à 7 h 15. Si la bête est tout près, il faut d'abord la semer.
+Maintiens E près d'un lit ou dans un abri pour dormir. De jour, tu dors jusqu'au soir. La nuit, tu te réveilles à 7 h 15. Si la bête est tout près, il faut d'abord la semer.
 
 REPRENDRE UNE GARDE
 
@@ -48,8 +46,8 @@ Le PC de l'hôte conserve le monde, les choix et les places des joueurs. Les nom
 SKIER
 
 Dès que tu chausses, on te voit de l’extérieur, la caméra au-dessus de toi. La souris la fait tourner.
-Quatre paires sont plantées dans la neige : au chalet, à la gare, au poste et à la tour. Maintiens E pour chausser.
-Regarde là où tu veux aller, les skis suivent. Z pousse sur les bâtons, Maj pousse plus fort, S freine, Espace saute, C se penche pour aller plus vite. Q et D aident à tourner.
+Une paire par joueur attend devant le refuge. Maintiens E pour chausser.
+Regarde là où tu veux aller, les skis suivent. Z pousse sur les bâtons, Maj pousse plus fort, S freine puis recule pour se dégager, Espace saute, C se penche pour aller plus vite. Q et D aident à tourner.
 Un arbre pris de face t’assomme : tu perds tes skis, il faut te relever et les ramasser dans la neige. V déchausse sans tomber. En descente tu vas plus vite que la bête. En montée, non.
 
 LA BÊTE

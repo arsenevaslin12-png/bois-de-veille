@@ -85,7 +85,7 @@ func _sac(v: Array) -> void:
 func instantane() -> Dictionary:
 	var d := {version=5, jour=p.jour, heure=p.ciel.heure, temps=p.t_jeu, places=[], pieces={}, portes={},
 		veille=p.veille.fait.duplicate(), incidents=p.veille.incidents, boites=[], fusil=p.fusil_libre, bete=p.wendigo.vie,
-		cable=p.cable, recit=p.recit.sauver(), quotidien=p.quotidien.sauver(),
+		cable=p.cable, recit=p.recit.sauver(), histoire=p.histoire.sauver(), quotidien=p.quotidien.sauver(),
 		secte=[p.secte.lieu,p.secte.marque,p.secte.deplace,p.secte.a_aide,p.secte.prochain]}
 	for j: Joueur in p.joueurs.values():
 		var s := {pos=j.global_position, cap=j.rotation.y, regard=j.pitch}
@@ -121,6 +121,7 @@ func ecrire() -> bool:
 
 @rpc("authority","reliable")
 func _reprise(d: Dictionary) -> void:
+	if d.has("histoire"): p.histoire.charger(d.histoire)
 	p.jour=d.jour
 	dernier_matin=p.jour
 	p.ciel.heure=d.heure

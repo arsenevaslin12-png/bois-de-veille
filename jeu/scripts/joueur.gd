@@ -43,7 +43,7 @@ func _unhandled_input(e: InputEvent) -> void:
 		return
 	if e is InputEventKey and e.pressed and not e.echo and e.physical_keycode==KEY_N:
 		choix_geste=""
-		partie.recit.suivant()
+		if not partie.histoire.mene(): partie.recit.suivant()
 		return
 	if partie.quotidien.touche(self,e): return
 	if rondins>0:

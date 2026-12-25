@@ -47,16 +47,16 @@ func vider() -> void:
 	_vols = []
 	dehors = false
 
-## Quatre paires plantées près des portes, les mêmes chez tout le monde.
+## Une paire par joueur, plantées en rang devant le refuge.
 func debut() -> void:
 	vider()
-	for q in [["meules", 1.9], ["gare", 2.4], ["poste", 2.2], ["tour", 2.6]]:
-		var l: Dictionary = P.lieux.L[q[0]]
+	for i in maxi(1, P.joueurs.size()):
+		var l: Dictionary = P.lieux.L.meules
 		var porte: Vector3 = l.porte
 		var dehors := porte - (l.dedans as Vector3)
 		dehors.y = 0.
 		dehors = dehors.normalized() if dehors.length() > .1 else Vector3.BACK
-		var o: Vector3 = porte + dehors.cross(Vector3.UP) * q[1] + dehors * .7
+		var o: Vector3 = porte + dehors.cross(Vector3.UP) * (1.9 + i * .62) + dehors * .7
 		_planter(Vector3(o.x, P.monde.sol(o.x, o.z), o.z), atan2(dehors.x, dehors.z))
 
 func _planter(o: Vector3, c: float) -> void:
@@ -252,11 +252,11 @@ func glisser(j: Joueur, av: Vector2, ok: bool, dt: float) -> void:
 		if en_air > .22: _reception(j, g, vh)
 		en_air = 0.
 		haut_max = 0.
-		var mu := .52 if ne < .05 else lerpf(.020, .046, smoothstep(.15, .42, ne))
+		var mu := lerpf(.075, lerpf(.020, .046, smoothstep(.15, .42, ne)), smoothstep(.0, .06, ne)) # la neige tassée des sentiers freine un peu, elle ne cloue plus
 		if P.lieux.dedans(o) != "": mu = 1.
 		var train := (.0021 if j.accroupi else .0036) * droit * droit
 		var a := 9.81 * descend / (1. + descend * descend)
-		var frein := mu * 9.81 + train + (8.5 if av.y > .2 else 0.)
+		var frein := mu * 9.81 + train + (8.5 if av.y > .2 and droit > .4 else 0.)
 		if absf(droit) < .35 and absf(a) < frein: droit = move_toward(droit, 0., dt * 3.)
 		else: droit = droit + a * dt - signf(droit) * minf(frein * dt, absf(droit))
 		# Les carres mordent : ce qui part de travers est freiné et soulève la neige.
@@ -276,6 +276,8 @@ func glisser(j: Joueur, av: Vector2, ok: bool, dt: float) -> void:
 				if corps.has(j.id): corps[j.id].pousse = 0.
 				j.souffle -= .035 if fort else .012
 				Sons.jouer("choc_mou", o, -16., 1.5, 14.)
+		if ok and av.y < -.2: droit = maxf(droit, minf(2.3, droit + 7. * dt)) # Z avance toujours
+		elif ok and av.y > .2 and droit < .4: droit = maxf(-1.5, droit - 5. * dt) # S à l'arrêt : on recule pour se dégager
 		droit = clampf(droit, -2.5, VMAX)
 		_effets(j, travers, droit, av.y > .2, ne, dt)
 		vh = f * droit + cote
@@ -309,7 +311,7 @@ func glisser(j: Joueur, av: Vector2, ok: bool, dt: float) -> void:
 		if t.length() < .35: t = nh.cross(Vector3.UP) * (1. if f.dot(nh.cross(Vector3.UP)) >= 0. else -1.)
 		t = (t.normalized() + nh * .22).normalized()
 		cap = lerp_angle(cap, atan2(-t.x, -t.z), 1. - exp(-dt * 11.))
-		var garde := maxf(avant * lerpf(.985, .90, -face), 1.1 if ok and av.y < -.2 else 0.)
+		var garde := maxf(avant * lerpf(.985, .90, -face), 2.1 if ok and av.y < -.2 else 0.)
 		j.velocity = Vector3(t.x * garde, j.velocity.y, t.z * garde)
 		j.global_position += nh * .015
 		if avant > 3.: Sons.jouer("derape", o, -10., 1.1, 20.)

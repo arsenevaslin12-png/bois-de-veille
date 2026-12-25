@@ -41,6 +41,9 @@ var carnage := Carnage.new()
 var remous := Remous.new()
 var anselme := FauxAmi.new()
 var combles := Combles.new()
+var histoire := Histoire.new()
+var reperes := Reperes.new()
+var rencontres := preload("res://scripts/rencontres.gd").new()
 var memoire := Memoire.new()
 var salon := []
 var traitre_voulu := false
@@ -72,6 +75,7 @@ const TACTIQUES := ["","file","leurre","rabat","affut","arbre","harde","absence"
 const ETATS_BETES := ["broute","va","guette","fuit","mulote","fouille","encercle","attaque","piste","mort","boit","dort","blesse","charge","chasse","mange","cache","abri","teste","retour"]
 
 func _ready() -> void:
+	get_tree().auto_accept_quit = false
 	for a in OS.get_cmdline_user_args():
 		var q := a.split("=")
 		arg[q[0].trim_prefix("--")] = q[1] if q.size() > 1 else "1"
@@ -175,7 +179,7 @@ func _ready() -> void:
 		essai_fenetre.P=self
 		add_child(essai_fenetre)
 	elif arg.has("prises") and arg.has("reseau"):
-		var essai_prises: Node = load("res://outils/reseau_prises.gd").new()
+		var essai_prises: Node = load("res://outils/reseau_histoire.gd" if arg.prises == "histoire" else "res://outils/reseau_prises.gd").new()
 		essai_prises.P = self
 		essai_prises.name = "EssaiPrises"
 		add_child(essai_prises)
@@ -302,6 +306,12 @@ func _demarrer(l: Array, traitre: bool) -> void:
 		add_child(anselme)
 		add_child(combles)
 		combles.installer(self)
+		add_child(histoire)
+		histoire.installer(self)
+		add_child(rencontres)
+		add_child(reperes)
+		reperes.installer(self)
+		rencontres.P = self
 		add_child(memoire)
 		memoire.installer(self)
 	anselme.vider()
@@ -312,6 +322,9 @@ func _demarrer(l: Array, traitre: bool) -> void:
 	derive.vider()
 	quotidien.demarrer()
 	if sauvegarde.attente.is_empty(): recit.debut()
+	histoire.debut()
+	rencontres.vider()
+	reperes.vider()
 	sauvegarde.debut()
 	if not arg.has("essai") and not arg.has("film") and not arg.has("reseau"): Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 func nettoyer() -> void:
@@ -491,7 +504,7 @@ func _process(dt: float) -> void:
 	if not en_jeu:
 		accueil()
 		return
-	if not arg.has("essai") and not arg.has("film"): ciel.vitesse = 24. / (22. * 60.)
+	if (not arg.has("essai") or arg.essai == "histoire") and not arg.has("film"): ciel.vitesse = 24. / (22. * 60.) * histoire.vitesse()
 	t_jeu += dt
 	if moi: monde.suivre(moi.global_position)
 	var nu := ciel.nuit() > .5
@@ -523,6 +536,9 @@ func _process(dt: float) -> void:
 	carnage.actualiser(dt)
 	anselme.actualiser(dt)
 	combles.actualiser(dt)
+	histoire.actualiser(dt)
+	reperes.actualiser(dt)
+	if not arg.has("film") and (not arg.has("essai") or arg.essai == "histoire"): rencontres.actualiser(dt)
 	remous.actualiser(dt)
 	var chrono := Time.get_ticks_usec()
 	secte.actualiser(dt)
@@ -547,6 +563,14 @@ func _process(dt: float) -> void:
 	if cable > 0.:
 		lieux.L.gare.volant.rotation.y += dt * 6.
 		lieux.L.gare.cabine.position.y = 4.05 + sin(t_jeu * 3.) * .015
+## Le moteur plante en rangeant ses ressources graphiques. Tout est déjà écrit sur le disque : on coupe net.
+func fermer() -> void:
+	for v in get_tree().get_nodes_in_group("sources_audio"): v.stop()
+	get_window().hide()
+	await get_tree().create_timer(.15).timeout
+	OS.kill(OS.get_process_id())
+func _notification(q: int) -> void:
+	if q == NOTIFICATION_WM_CLOSE_REQUEST and arg.is_empty(): fermer()
 func accueil() -> void: # la caméra glisse lentement devant le chalet
 	if arg.has("vues") or arg.has("diag"): return
 	var a := Time.get_ticks_msec() * .00011
@@ -881,6 +905,7 @@ func actions(j: Joueur) -> Dictionary:
 		var priorite := .4 if c>.85 else 0.
 		if k=="effacer_marque": priorite+=1.3
 		if k=="relever" or k=="monter": priorite+=1.
+		if k=="histoire" or k=="prendre" and histoire.mene(): priorite+=1.8
 		# À portée égale, viser le papier ou la commande de l’itinéraire choisi.
 		if k=="recit" and a.size()==2 and a[0]==recit.fil and c>.80: priorite+=.72
 		l.append({n=n-priorite,tx=tx,k=k,a=a,d=d})
@@ -888,19 +913,20 @@ func actions(j: Joueur) -> Dictionary:
 	if eaux.prises.has(j.id): return {} if l.is_empty() else l[0]
 	secte.actions(aj)
 	if not separe.actions(j,aj): grottes.actions(j,aj)
-	recit.actions(j,aj)
+	if not histoire.mene(): recit.actions(j,aj) # les billets au hasard brouillaient l'histoire
 	quotidien.actions(j,aj)
 	ski.actions(j,aj)
 	prises.actions(j,aj)
 	anselme.actions(j,aj)
 	combles.actions(j,aj)
+	histoire.actions(j,aj)
 	veille.actions(j,aj)
 	for x in joueurs.values():
 		if x != j and x.terre > 0. and not x.mort: aj.call(x.global_position, 2., "Relever " + x.nom, "relever", [x.id], 3.)
 	for i in betes.size():
 		if betes[i].mort and not betes[i].vide: aj.call(betes[i].lieu(), 1.9, "Dépecer", "depecer", [i], 3.2)
 	for k in pieces:
-		if not pieces[k].pose and pieces[k].porteur == 0 and j.porte == "": aj.call(pieces[k].noeud.global_position, 1.9, "Prendre " + pieces[k].nom, "prendre", [k], .7)
+		if not pieces[k].pose and pieces[k].porteur == 0 and j.porte == "" and not (histoire.mene() and histoire.n < {fusible = 3, courroie = 12}.get(k, 0)): aj.call(pieces[k].noeud.global_position, 1.9, "Prendre " + pieces[k].nom, "prendre", [k], .7)
 	var tr: Vector3 = lieux.L.gare.treuil
 	if j.porte != "" and pieces.has(j.porte): aj.call(tr, 2., "Monter " + pieces[j.porte].nom, "monter", [j.porte], 4.)
 	elif reste() == 0 and cable < 0.: aj.call(tr, 2., "Démarrer le téléphérique", "levier", [], 5.)
@@ -938,6 +964,9 @@ func _demande(k: String, a: Array) -> void:
 func executer(k: String, a: Array, j: Joueur) -> void: # hôte : vérifie, puis annonce à tous
 	if not en_jeu or not j or j.mort or j.terre > 0.: return
 	if prises.demander(k,a,j): return
+	if k == "histoire":
+		histoire.demander(a, j)
+		return
 	if k == "combles":
 		combles.demander(a, j)
 		return
@@ -1137,7 +1166,7 @@ func arrivee() -> void: # la cabine est là
 	if traitre():
 		t_vote = 26.
 		rpc_tous("_vote", [debout().map(func(j): return [j.id, j.nom])])
-	else: rpc_tous("_fin", [true, "La cabine a franchi le col."])
+	else: rpc_tous("_fin", [true, "La cabine a franchi le col.\nEn bas, la station est éteinte depuis 1987." if histoire.mene() else "La cabine a franchi le col."])
 @rpc("authority", "call_local", "reliable")
 func _vote(l: Array) -> void:
 	if moi and moi.vivant(): interface.vote(l)
@@ -1202,7 +1231,7 @@ func _faire_tir(j: Joueur, quoi: String, o: Vector3, d: Vector3, f: float, g: in
 		bruit(o, 9.)
 		return
 	bruit(o, 130.)
-	petite_faune.tir(o)
+	if not petite_faune.toucher(o, d, 60., .16): petite_faune.tir(o)
 	if not j.local:
 		Sons.jouer("fusil", o, 6., 1., 260.)
 		Effets.tir(self, o + d * .75 + Vector3.DOWN * .12, d, null)

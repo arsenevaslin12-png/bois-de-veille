@@ -167,6 +167,10 @@ func _entrees() -> void:
 		add_child(g)
 		g.position = Vector3(s[0], p.monde.sol(s[0], s[1]) - .04, s[1])
 		g.rotation.y = s[2]
+		_abords(g, n)
+		if n == 1: # plus de coque : de vrais blocs écroulés sous une souche arrachée
+			_trou(g, noir)
+			continue
 		var x := MeshInstance3D.new()
 		x.mesh = l[n]
 		x.material_override = mat
@@ -186,19 +190,56 @@ func _entrees() -> void:
 		q.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		g.add_child(q)
 		if n == 0: _glacons(g, [Vector3(-.75, 2.02, 1.02), Vector3(.8, 2.05, 1.0)], 11, .55, 3)
-		elif n == 1:
-			for r in [["root_cluster_01", Vector3(1.15, 1.75, .95), 3.6, .62], ["root_cluster_01", Vector3(-1.25, 1.55, .9), 1.2, .55]]:
-				var o := Outils.modele(r[0])
-				g.add_child(o)
-				o.position = r[1]
-				o.rotation = Vector3(.9, r[2], .2)
-				o.scale = Vector3.ONE * float(r[3])
 		else:
 			var bois := Outils.pbr("vieuxbois", .6, Color(.62, .55, .47))
 			for z in [.95, -.35]:
 				for a in [-1., 1.]: Outils.boite(g, Vector3(.21, 2.3, .21), Vector3(a * .98, 1.0, z), bois, true).rotation.z = a * .05
 				Outils.boite(g, Vector3(2.45, .23, .24), Vector3(0, 2.12, z), bois)
 			for i in 5: Outils.boite(g, Vector3(.19, .045, 1.5), Vector3(-.8 + i * .4, 2.26, .3), bois)
+
+func _bloc(g: Node3D, nom: String, o: Vector3, rot: Vector3, e: Vector3, neige := .55) -> void:
+	var m := Outils.modele(nom)
+	g.add_child(m)
+	m.position = o
+	m.rotation = rot
+	m.scale = e
+	Outils.habiller(m, neige, false, Color(.50, .54, .60))
+	Outils.solides(m)
+func _abords(g: Node3D, n: int) -> void: # des blocs au pied : l'entrée sort de la pente, elle n'est plus posée dessus
+	var r := RandomNumberGenerator.new()
+	r.seed = 40 + n
+	for i in 9:
+		var s := 1. if i % 2 else -1.
+		var q := Vector3(s * r.randf_range(2.1, 4.6), 0, r.randf_range(-2.4, 2.2))
+		var v := g.to_global(q)
+		q.y = p.monde.sol(v.x, v.z) - g.global_position.y - .18
+		var k := r.randf_range(.45, 1.15)
+		_bloc(g, ["namaqualand_boulder_04", "namaqualand_boulder_02", "boulder_01"][i % 3], q, Vector3(r.randf_range(-.2, .2), r.randf() * TAU, r.randf_range(-.2, .2)), Vector3(k, k * r.randf_range(.7, 1.1), k))
+func _trou(g: Node3D, noir: Material) -> void:
+	for b in [[Vector3(-1.95, -.25, .15), Vector3(0, .4, .16), Vector3(1.25, 1.5, 1.4)], [Vector3(2.0, -.3, .0), Vector3(0, 2.5, -.14), Vector3(1.3, 1.45, 1.35)],
+			[Vector3(.15, 1.62, -.75), Vector3(.12, 1.2, .05), Vector3(1.75, .85, 1.35)], [Vector3(-1.5, .9, -1.9), Vector3(0, 3.4, 0), Vector3(1.6, 1.3, 1.5)], [Vector3(1.6, .7, -2.1), Vector3(0, 5.1, 0), Vector3(1.6, 1.4, 1.5)]]:
+		_bloc(g, "namaqualand_boulder_04", b[0], b[1], b[2], .6)
+	for t in [["root_cluster_01", Vector3(.1, 2.25, .55), Vector3(1.25, 0., .1), .60], ["root_cluster_01", Vector3(-.75, 2.15, .35), Vector3(1.5, .5, -.2), .48], ["root_cluster_01", Vector3(.95, 2.1, .4), Vector3(1.4, -.6, .25), .50], ["pine_roots", Vector3(0, 2.3, .2), Vector3(.5, .3, 0), 1.3]]:
+		var o := Outils.modele(t[0])
+		g.add_child(o)
+		o.position = t[1]
+		o.rotation = t[2]
+		o.scale = Vector3.ONE * float(t[3])
+	var tr := Outils.modele("dead_tree_trunk_02") # l'arbre dont la souche a ouvert le trou
+	g.add_child(tr)
+	tr.position = Vector3(1.4, 2.75, -1.2)
+	tr.rotation = Vector3(.1, .75, .32)
+	tr.scale = Vector3.ONE * 1.25
+	Outils.habiller(tr, .5)
+	for z in [-.25, -.8]:
+		var q := MeshInstance3D.new()
+		var b := QuadMesh.new()
+		b.size = Vector2(3.2, 2.7)
+		q.mesh = b
+		q.material_override = noir
+		q.position = Vector3(0, .95, z)
+		q.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		g.add_child(q)
 
 func _glacons(g: Node3D, ligne: Array, n: int, l: float, graine: int) -> void:
 	var r := RandomNumberGenerator.new()

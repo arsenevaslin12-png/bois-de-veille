@@ -175,7 +175,7 @@ func dedans(j: Joueur) -> bool:
 	if not is_instance_valid(j) or not g or not j.is_inside_tree(): return false
 	var o := g.to_local(j.global_position)
 	return o.y > SOL - .4 and o.y < SOL + 2.6 and absf(o.x) < 4.4 and o.z < .3 and o.z > -8.2
-func ouverte() -> bool: return P.jour > 0
+func ouverte() -> bool: return P.jour > 0 or P.histoire.mene() and P.histoire.n >= 8
 
 func actions(j: Joueur, aj: Callable) -> void:
 	if j.global_position.distance_squared_to(g.global_position) > 200.: return
@@ -201,6 +201,7 @@ func passer(id: int, q: int) -> void:
 			tenir()
 			feuille.visible = true
 			Sons.jouer("page", null, -6.)
+		P.histoire.lu()
 		return
 	if q == 3:
 		if P.hote(): P.rpc_tous("_fin", [false, "Il restait une place à table.\nLe prochain groupe arrive jeudi."])
@@ -209,7 +210,7 @@ func passer(id: int, q: int) -> void:
 	if not j.local: return
 	j.velocity = Vector3.ZERO
 	j.global_position = g.to_global(HAUT if q == 1 else BAS)
-	j.rotation.y = g.global_rotation.y + (-PI * .72 if q == 1 else PI * .5)
+	j.rotation.y = g.global_rotation.y + (-PI * .30 if q == 1 else PI * .5)
 
 func actualiser(dt: float) -> void:
 	if not P.moi: return
@@ -231,7 +232,7 @@ func actualiser(dt: float) -> void:
 		if m[1] <= 0.:
 			Sons.jouer("pas_bois", m[0], m[2], .82, 15.)
 	_marche = _marche.filter(func(m): return m[1] > 0.)
-	if not P.hote() or P.arg.has("essai"): return
+	if not P.hote() or P.arg.has("essai") or P.histoire.mene(): return
 	_pas -= dt
 	if _pas > 0.: return
 	_pas = randf_range(70., 150.)
