@@ -138,7 +138,7 @@ func rang(k: String) -> int:
 func apres(k: String) -> bool: return n >= rang(k)
 func kilos(j: Joueur) -> float: return preload("res://scripts/registre.gd").kilos(j.nom) + (.0 if not apres("pesee2") else 2.4)
 func virgule(x: float) -> String: return ("%.1f" % x).replace(".", ",")
-func mene() -> bool: return P != null and P.en_jeu and (P.arg.get("essai", "") in ["histoire", "van"] or P.arg.get("prises", "") == "histoire" or not (P.arg.has("essai") or P.arg.has("film") or P.arg.has("reseau")))
+func mene() -> bool: return P != null and P.en_jeu and (P.arg.get("essai", "") in ["histoire", "van", "visite"] or P.arg.get("prises", "") == "histoire" or not (P.arg.has("essai") or P.arg.has("film") or P.arg.has("reseau")))
 func _au_sol(q: Vector3) -> Vector3: return Vector3(q.x, P.monde.sol(q.x, q.z) + P.monde.neige(q.x, q.z) * .6, q.z)
 func id() -> String: return ETAPES[n][0]
 
@@ -401,7 +401,9 @@ func _scenes(dt: float) -> void:
 			if not _vu and _regarde(a.position + Vector3.UP * 1.5, .84):
 				_vu = true
 				_sursaut(.8)
-			if t > 9. and not _regarde(a.position + Vector3.UP, .3) or t > 26.:
+			var vers := P.moi.global_position - a.position # il parle en face, et il reste tant qu'il parle
+			a.rotation.y = lerp_angle(a.rotation.y, atan2(vers.x, vers.z), 1. - exp(-dt * 2.6))
+			if apres("fusible") and voix.is_empty() and _dit <= 0. and not _regarde(a.position + Vector3.UP, .3) or t > 90.:
 				a.visible = false
 				scene = ""
 		"reveil":

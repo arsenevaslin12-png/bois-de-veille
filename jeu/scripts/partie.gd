@@ -505,7 +505,7 @@ func _process(dt: float) -> void:
 	if not en_jeu:
 		accueil()
 		return
-	if (not arg.has("essai") or arg.essai == "histoire") and not arg.has("film"): ciel.vitesse = 24. / (22. * 60.) * histoire.vitesse()
+	if (not arg.has("essai") or arg.essai in ["histoire", "visite"]) and not arg.has("film"): ciel.vitesse = 24. / (22. * 60.) * histoire.vitesse()
 	t_jeu += dt
 	if moi: monde.suivre(moi.global_position)
 	var nu := ciel.nuit() > .5
@@ -539,7 +539,7 @@ func _process(dt: float) -> void:
 	combles.actualiser(dt)
 	histoire.actualiser(dt)
 	reperes.actualiser(dt)
-	if not arg.has("film") and (not arg.has("essai") or arg.essai == "histoire"): rencontres.actualiser(dt)
+	if not arg.has("film") and (not arg.has("essai") or arg.essai in ["histoire", "visite"]): rencontres.actualiser(dt)
 	remous.actualiser(dt)
 	var chrono := Time.get_ticks_usec()
 	secte.actualiser(dt)

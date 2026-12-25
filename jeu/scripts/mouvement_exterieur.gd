@@ -219,7 +219,7 @@ func suivre(h: Humain, local: Vector3, dt: float, intensite := 1.) -> void:
 	var objectif:=Vector2.ZERO
 	if local.length_squared()>.01 and local.z>-.25:
 		objectif.x=clampf(atan2(local.x,local.z),-1.09,1.09)
-		objectif.y=clampf(-atan2(local.y,Vector2(local.x,local.z).length()),-.52,.67)
+		objectif.y=clampf(-atan2(local.y-h.p[h.id.head].y-.06,maxf(.35,Vector2(local.x,local.z).length())),-.52,.67) # depuis les yeux, pas depuis les pieds
 	regard=regard.lerp(objectif,1.-exp(-dt*9.))
 	var oriente:=Quaternion(Vector3.UP,regard.x)*Quaternion(Vector3.RIGHT,regard.y+.013*souffle)
 	h.q[h.id.neck_01]=h.q[h.id.neck_01].slerp(oriente,intensite*.38)

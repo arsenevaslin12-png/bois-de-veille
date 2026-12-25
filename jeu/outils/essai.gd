@@ -949,6 +949,8 @@ func van() -> void:
 	await load("res://outils/van.gd").new().lancer(self)
 func percees() -> void:
 	await load("res://outils/percees.gd").new().lancer(self)
+func visite() -> void:
+	await load("res://outils/visite.gd").new().lancer(self)
 func bloque() -> void:
 	await load("res://outils/bloque.gd").new().lancer(self)
 func combles() -> void:

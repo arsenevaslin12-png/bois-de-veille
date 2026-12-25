@@ -4,6 +4,7 @@ extends Node
 var P: Partie
 var _t := 25.
 var vues := 0
+var force := ""             # pour filmer : quelle bête envoyer
 
 func vider() -> void: _t = 25.
 func actualiser(dt: float) -> void:
@@ -19,6 +20,7 @@ func actualiser(dt: float) -> void:
 	var genre: String = genres[randi() % genres.size()]
 	for b: Bete in P.betes: # il y en a déjà une tout près : inutile
 		if b.espece == genre and not b.mort and b.global_position.distance_to(o) < 60.: return
+	if force != "": genre = force
 	var meute := []
 	for b: Bete in P.betes:
 		if b.espece != genre or b.mort or P.voit_joueur(b.global_position + Vector3.UP): continue
